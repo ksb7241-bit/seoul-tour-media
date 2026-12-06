@@ -1,4 +1,21 @@
 [
- {"date": "2026-12-06", "slot": "test", "type": "정보형", "topic": "2026 서울 겨울축제 캘린더", "folder": "posts/2026-12-winter-festival",
-  "carousel_id": "18120750301815741", "reel_id": "18099531455255216", "story_id": "18456971611121119"}
+ {
+  "date": "2026-12-06",
+  "slot": "test",
+  "type": "정보형",
+  "topic": "2026 서울 겨울축제 캘린더",
+  "folder": "posts/2026-12-winter-festival",
+  "carousel_id": "18120750301815741",
+  "reel_id": "18099531455255216",
+  "story_id": "18456971611121119"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "manual",
+  "category": "후기형",
+  "type": "후기형",
+  "topic": "장작집 연남본점",
+  "folder": "posts/2026-12-06-jangjakjip",
+  "status": "제작 완료 · 계정 주인 확인 대기(자동 발행에서 다시 만들지 말 것)"
+ }
 ]
