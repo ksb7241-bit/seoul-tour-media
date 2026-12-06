@@ -91,3 +91,18 @@ if __name__ == "__main__":
     d = ImageDraw.Draw(st); text(d, (540, 240), "프로필에서 새 게시물 확인하기", font("Black", 46), MINT, stroke=5)
     st.save(f"{out}/story.jpg", quality=92)
     print("ok", len(spec["slides"]))
+
+
+def reel_cover(sl, out, credit=""):
+    """릴스 썸네일(9:16). 프로필 그리드(가운데 3:4)에서도 잘 보이게 큰 글씨를 화면 가운데에."""
+    W, H = 1080, 1920
+    img = cover(sl["photo"], W, H)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 95)); img = Image.alpha_composite(img, ov)
+    d = ImageDraw.Draw(img); cx = W // 2
+    lines = sl.get("cover_lines") or [sl["title"]]
+    y = H // 2 - (len(lines) * 170) // 2 + 60
+    if sl.get("cover_hook"):
+        text(d, (cx, y - 120), sl["cover_hook"], fit(sl["cover_hook"], "Black", 64, W - 120), WHITE, stroke=7)
+    for i, ln in enumerate(lines):
+        text(d, (cx, y + i * 170), ln, fit(ln, "Black", 150, W - 100), YEL if i < len(lines) - 1 or len(lines) == 1 else WHITE, stroke=12)
+    img.convert("RGB").save(out, quality=92)
