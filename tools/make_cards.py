@@ -92,7 +92,7 @@ def render(sl, W, H, idx, total, mode="feed"):
     img = photo_bg(W, H, idx)
     d = ImageDraw.Draw(img)
     cx = W // 2
-    off = (H - 1350) // 2  # vertical offset so 9:16 keeps content centered
+    off = 0 if H == 1350 else 140  # 릴스·스토리: 내용을 위쪽에 둬서 하단 UI에 안 가리게
     S = lambda y: y + off
     # brand badge
     text(d, (cx, S(70)), "SEOUL TOUR · 서울투어", font("Bold", 30), (255, 255, 255, 200))
@@ -137,7 +137,7 @@ def render(sl, W, H, idx, total, mode="feed"):
         text(d, (cx, S(1250)), "📌 저장하고 같이 갈 사람 태그!", font("Bold", 36), (255, 255, 255))
     if mode == "feed":
         text(d, (W - 60, S(70)), f"{idx+1}/{total}", font("Bold", 28), (255, 255, 255), anchor="rm")
-    text(d, (W // 2, H - 28), credit(idx), font("Regular", 20), (235, 235, 235), stroke=2, anchor="mm")
+    text(d, (W // 2, H - 28) if mode == "feed" else (W // 2, 100), credit(idx), font("Regular", 20), (235, 235, 235), stroke=2, anchor="mm")
     return img.convert("RGB")
 
 out = sys.argv[1]

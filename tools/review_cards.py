@@ -44,16 +44,17 @@ def pin(d, x, y, r=22):
 
 def render(sl, W, H, idx, total, credit, mode):
     img = shade(cover(sl["photo"], W, H), top=0.45)
-    d = ImageDraw.Draw(img); cx = W // 2
+    d = ImageDraw.Draw(img); cx = W // 2 if mode == "feed" else W // 2 - 50
+    WW = W if mode == "feed" else W - 200  # 릴스 오른쪽 버튼(좋아요·댓글) 영역 피하기
     text(d, (cx, 56), "SEOUL TOUR · 서울투어", font("Bold", 28), WHITE, stroke=2)
     if mode == "feed": text(d, (W - 50, 56), f"{idx+1}/{total}", font("Bold", 26), WHITE, stroke=2, anchor="rm")
-    k = sl.get("kind", "photo"); base = H - 120
+    k = sl.get("kind", "photo"); base = H - 120 if mode == "feed" else H - 600  # 릴스·스토리는 하단 UI(캡션·버튼)에 가리지 않게 위로
     if k == "cover":
-        text(d, (cx, base - 300), sl["hook"], fit(sl["hook"], "Black", 52, W - 90), WHITE, stroke=6)
-        text(d, (cx, base - 190), sl["title"], fit(sl["title"], "Black", 120, W - 80), YEL, stroke=10)
+        text(d, (cx, base - 300), sl["hook"], fit(sl["hook"], "Black", 52, WW - 90), WHITE, stroke=6)
+        text(d, (cx, base - 190), sl["title"], fit(sl["title"], "Black", 120, WW - 80), YEL, stroke=10)
         aw = font("Black", 50).getlength(sl["addr"])
         pin(d, int(cx - aw / 2 - 45), base - 70)
-        text(d, (cx + 20, base - 72), sl["addr"], fit(sl["addr"], "Black", 50, W - 200), WHITE, stroke=6)
+        text(d, (cx + 20, base - 72), sl["addr"], fit(sl["addr"], "Black", 50, WW - 200), WHITE, stroke=6)
         text(d, (cx, base + 5), sl["park"], font("Black", 40), WHITE, stroke=5)
     elif k == "menu":
         ov = Image.new("RGBA", img.size); od = ImageDraw.Draw(ov)
@@ -63,21 +64,21 @@ def render(sl, W, H, idx, total, credit, mode):
         text(d, (cx, top + 70), sl["title"], font("Black", 64), YEL, stroke=6)
         y = top + 160
         for n, p in sl["items"]:
-            text(d, (120, y), n, fit(n, "Bold", 44, W - 480), WHITE, anchor="lm")
+            text(d, (120, y), n, fit(n, "Bold", 44, WW - 480), WHITE, anchor="lm")
             text(d, (W - 120, y), p, font("Black", 46), YEL, anchor="rm")
             y += 90
         if sl.get("note"): text(d, (cx, y + 20), sl["note"], font("Regular", 28), (230, 230, 230))
     elif k == "end":
-        text(d, (cx, base - 330), sl["title"], fit(sl["title"], "Black", 96, W - 80), YEL, stroke=9)
+        text(d, (cx, base - 330), sl["title"], fit(sl["title"], "Black", 96, WW - 80), YEL, stroke=9)
         y = base - 200
         for line in sl["lines"]:
-            ov = Image.new("RGBA", img.size); ImageDraw.Draw(ov).rounded_rectangle([110, y - 46, W - 110, y + 46], 46, fill=(255, 255, 255, 235))
+            ov = Image.new("RGBA", img.size); hw = (WW - 220) // 2; ImageDraw.Draw(ov).rounded_rectangle([cx - hw, y - 46, cx + hw, y + 46], 46, fill=(255, 255, 255, 235))
             img.alpha_composite(ov); d = ImageDraw.Draw(img)
-            text(d, (cx, y), line, fit(line, "Black", 42, W - 280), (30, 20, 60)); y += 112
+            text(d, (cx, y), line, fit(line, "Black", 42, WW - 280), (30, 20, 60)); y += 112
     else:
-        text(d, (cx, base - 110), sl["hook"], fit(sl["hook"], "Black", 50, W - 90), WHITE, stroke=6)
-        text(d, (cx, base - 20), sl["title"], fit(sl["title"], "Black", 84, W - 80), YEL, stroke=8)
-    text(d, (cx, H - 26), credit, font("Regular", 22), (235, 235, 235), stroke=2)
+        text(d, (cx, base - 110), sl["hook"], fit(sl["hook"], "Black", 50, WW - 90), WHITE, stroke=6)
+        text(d, (cx, base - 20), sl["title"], fit(sl["title"], "Black", 84, WW - 80), YEL, stroke=8)
+    text(d, (cx, H - 26) if mode == "feed" else (cx, 100), credit, font("Regular", 22), (235, 235, 235), stroke=2)
     return img.convert("RGB")
 
 if __name__ == "__main__":
@@ -87,6 +88,6 @@ if __name__ == "__main__":
         for i, sl in enumerate(spec["slides"]):
             render(sl, W, H, i, len(spec["slides"]), spec["credit"], m).save(f"{out}/{m}/{i+1:02d}.jpg", quality=92)
     s0 = dict(spec["slides"][0]); st = render(s0, 1080, 1920, 0, 1, spec["credit"], "story")
-    d = ImageDraw.Draw(st); text(d, (540, 300), "프로필에서 새 게시물 확인하기", font("Black", 46), MINT, stroke=5)
+    d = ImageDraw.Draw(st); text(d, (540, 240), "프로필에서 새 게시물 확인하기", font("Black", 46), MINT, stroke=5)
     st.save(f"{out}/story.jpg", quality=92)
     print("ok", len(spec["slides"]))
