@@ -44,11 +44,11 @@ def pin(d, x, y, r=22):
 
 def render(sl, W, H, idx, total, credit, mode):
     img = shade(cover(sl["photo"], W, H), top=0.45)
-    d = ImageDraw.Draw(img); cx = W // 2 if mode == "feed" else W // 2 - 50
-    WW = W if mode == "feed" else W - 200  # 릴스 오른쪽 버튼(좋아요·댓글) 영역 피하기
+    d = ImageDraw.Draw(img); cx = W // 2
+    WW = W if mode == "feed" else W - 240  # 릴스·스토리는 좌우 여백을 똑같이 넓혀 가운데 정렬 유지
     text(d, (cx, 56), "SEOUL TOUR · 서울투어", font("Bold", 28), WHITE, stroke=2)
     if mode == "feed": text(d, (W - 50, 56), f"{idx+1}/{total}", font("Bold", 26), WHITE, stroke=2, anchor="rm")
-    k = sl.get("kind", "photo"); base = H - 120 if mode == "feed" else H - 600  # 릴스·스토리는 하단 UI(캡션·버튼)에 가리지 않게 위로
+    k = sl.get("kind", "photo"); base = H - 120 if mode == "feed" else int(H * 0.62)  # 릴스·스토리는 화면 가운데쯤(하단 UI·오른쪽 버튼 위)
     if k == "cover":
         text(d, (cx, base - 300), sl["hook"], fit(sl["hook"], "Black", 52, WW - 90), WHITE, stroke=6)
         text(d, (cx, base - 190), sl["title"], fit(sl["title"], "Black", 120, WW - 80), YEL, stroke=10)
@@ -59,13 +59,14 @@ def render(sl, W, H, idx, total, credit, mode):
     elif k == "menu":
         ov = Image.new("RGBA", img.size); od = ImageDraw.Draw(ov)
         top = H // 2 - 70 * len(sl["items"]) // 2 - 110
-        od.rounded_rectangle([70, top, W - 70, top + 150 + 90 * len(sl["items"])], 36, fill=(10, 8, 20, 185))
+        mx = 70 if mode == "feed" else 150
+        od.rounded_rectangle([mx, top, W - mx, top + 150 + 90 * len(sl["items"])], 36, fill=(10, 8, 20, 185))
         img.alpha_composite(ov); d = ImageDraw.Draw(img)
         text(d, (cx, top + 70), sl["title"], font("Black", 64), YEL, stroke=6)
         y = top + 160
         for n, p in sl["items"]:
-            text(d, (120, y), n, fit(n, "Bold", 44, WW - 480), WHITE, anchor="lm")
-            text(d, (W - 120, y), p, font("Black", 46), YEL, anchor="rm")
+            text(d, (mx + 50, y), n, fit(n, "Bold", 44, W - 2 * mx - 300), WHITE, anchor="lm")
+            text(d, (W - mx - 50, y), p, font("Black", 46), YEL, anchor="rm")
             y += 90
         if sl.get("note"): text(d, (cx, y + 20), sl["note"], font("Regular", 28), (230, 230, 230))
     elif k == "end":
