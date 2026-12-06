@@ -11,12 +11,23 @@
  },
  {
   "date": "2026-12-06",
-  "slot": "manual",
+  "slot": "저녁(수동, 19:2x)",
   "category": "후기형",
   "type": "후기형",
   "topic": "장작집 연남본점",
   "folder": "posts/2026-12-06-jangjakjip",
-  "status": "제작 완료 · 계정 주인 확인 대기(자동 발행에서 다시 만들지 말 것)"
+  "status": "발행 완료",
+  "carousel_id": "18105895226434161",
+  "reel_id": "17924593086459468",
+  "story_id": "17959494603316112",
+  "threads_post_id": "18150457480604263",
+  "threads_reply_ids": [
+   "18174890521463844",
+   "18055694084812244",
+   "18123495635470392"
+  ],
+  "music": "pixabay/kpop_upbeat.mp3",
+  "tagged": "@jip.company"
  },
  {
   "date": "2026-12-06",
