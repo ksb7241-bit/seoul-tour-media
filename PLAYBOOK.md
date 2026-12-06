@@ -32,3 +32,13 @@
 3. 커밋·push → raw URL 200 확인
 4. 캐러셀 → 릴스 → 스토리 발행
 5. posted.json에 기록 후 push
+
+## 스레드(Threads) 동시 발행
+- 계정: Windsor.ai 커넥터 `threads`, account id `28991214330579149` (seoul_tour_)
+- 액션: create_image_post(image_url, text≤500자), create_reply(reply_to_id, text≤500자), create_text_post
+- 인스타 발행 직후 같은 주제로 스레드 타래를 올린다(스레드는 글 중심, 인스타 캡션 복붙 금지):
+  1. 본문: 캐러셀 표지(feed/01.jpg raw URL) + 짧은 훅 2~3줄 + "🧵 아래 타래로 정리" (해시태그는 1개만, 예: #서울가볼만한곳)
+  2. 답글 3~8개: 항목 하나당 답글 하나(날짜·장소·꿀팁), 자연스러운 말투
+  3. 마지막 답글: "사진으로 정리한 버전은 인스타 @seoul_tour_ 에 있어요" + 출처(사진·정보)
+- 답글은 각 이전 게시물/답글 id에 이어 단다. 실패하면 중복 발행하지 말고 보고.
+- posted.json 기록에 threads_post_id 도 남긴다.
