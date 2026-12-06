@@ -6,7 +6,7 @@
 
 ## 계정·도구
 - Instagram 계정: seoul_tour_ (Windsor.ai connector `instagram`, account id `17841460810818618`)
-  - 액션: create_carousel_post, create_video_post(share_to_feed=true), create_story
+  - 액션: create_carousel_post, create_video_post(share_to_feed=false — 릴스는 프로필 그리드에 올리지 않고 릴스 탭에만. 캐러셀과 이미지가 겹치지 않게), create_story
 - 미디어 호스팅: 이 저장소(public)에 push한 뒤 `https://raw.githubusercontent.com/ksb7241-bit/seoul-tour-media/main/<path>` 를 URL로 사용
 - 이미지 4:5(1080x1350) JPEG, 릴스·스토리 9:16(1080x1920)
 
