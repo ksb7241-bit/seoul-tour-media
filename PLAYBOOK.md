@@ -2,6 +2,8 @@
 
 매 실행마다 게시물 세트 1개를 만들어 발행한다: 캐러셀(10장 이내) + 같은 내용의 릴스(음악 포함) + 스토리 알림 1장.
 
+※ API로 올린 스토리는 링크 스티커·게시물 공유가 안 돼서 눌러도 게시물로 이동하지 않는다. 스토리 문구는 '프로필에서 새 게시물 확인하기'처럼 프로필 방문을 유도하고, '누르면 이동' 같은 표현은 쓰지 않는다.
+
 ## 계정·도구
 - Instagram 계정: seoul_tour_ (Windsor.ai connector `instagram`, account id `17841460810818618`)
   - 액션: create_carousel_post, create_video_post(share_to_feed=true), create_story

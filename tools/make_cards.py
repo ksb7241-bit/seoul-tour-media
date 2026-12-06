@@ -105,7 +105,7 @@ def render(sl, W, H, idx, total, mode="feed"):
             text(d, (cx, y), line, f, YEL if i < 2 else WHITE, stroke=10)
             y += 185
         text(d, (cx, S(1050)), sl["sub"], fit(sl["sub"], "Bold", 44, W - 120), WHITE, stroke=4)
-        text(d, (cx, S(1240)), {"feed": sl["foot"], "reel": "끝까지 보고 저장하기", "story": "새 게시물 보러 가기"}[mode], font("Bold", 42), MINT, stroke=4)
+        text(d, (cx, S(1240)), {"feed": sl["foot"], "reel": "끝까지 보고 저장하기", "story": "프로필에서 새 게시물 확인하기"}[mode], font("Bold", 42), MINT, stroke=4)
     elif sl.get("kind") == "end":
         y = S(330)
         for line in sl["title"]:
