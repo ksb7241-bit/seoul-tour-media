@@ -45,4 +45,4 @@
 
 ## 릴스·스토리 글씨 위치
 - 9:16에서 하단 약 28%(캡션·음원 표시)와 오른쪽 약 18%(좋아요·댓글 버튼)는 인스타 UI에 가려진다. 제목·주소 등 핵심 글씨는 세로 72% 위, 가로 82% 안쪽에 둔다. tools/review_cards.py, tools/make_cards.py 는 이미 반영됨. 피드(4:5)는 기존 위치 그대로.
-- 릴스 썸네일: tools/review_cards.py 의 reel_cover() 로 큰 제목을 화면 가운데(프로필 그리드 3:4 크롭 안)에 넣은 cover.jpg 를 만들고, create_video_post 의 cover_url 로 지정한다(기존 서울투어 릴스처럼 가운데 큰 글씨). 정보형은 make_cards 표지(1번 장 9:16)를 cover_url 로 쓴다.
+- 릴스 썸네일: tools/review_cards.py 의 reel_cover() 로 타이틀(훅)은 크게, 업체명은 작게 화면 가운데(프로필 그리드 3:4 크롭 안)에 넣은 cover.jpg 를 만들고, create_video_post 의 cover_url 로 지정한다(기존 서울투어 릴스처럼 가운데 큰 글씨). 정보형은 make_cards 표지(1번 장 9:16)를 cover_url 로 쓴다.

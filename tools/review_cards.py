@@ -94,15 +94,16 @@ if __name__ == "__main__":
 
 
 def reel_cover(sl, out, credit=""):
-    """릴스 썸네일(9:16). 프로필 그리드(가운데 3:4)에서도 잘 보이게 큰 글씨를 화면 가운데에."""
+    """릴스 썸네일(9:16). 타이틀(훅)을 크게, 업체명은 작게. 프로필 그리드(가운데 3:4) 안에 들어오게 화면 가운데 배치.
+    sl: cover_title(줄 리스트, 크게), cover_sub(업체명, 작게), photo"""
     W, H = 1080, 1920
     img = cover(sl["photo"], W, H)
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 95)); img = Image.alpha_composite(img, ov)
+    img = Image.alpha_composite(img, Image.new("RGBA", (W, H), (0, 0, 0, 95)))
     d = ImageDraw.Draw(img); cx = W // 2
-    lines = sl.get("cover_lines") or [sl["title"]]
-    y = H // 2 - (len(lines) * 170) // 2 + 60
-    if sl.get("cover_hook"):
-        text(d, (cx, y - 120), sl["cover_hook"], fit(sl["cover_hook"], "Black", 64, W - 120), WHITE, stroke=7)
+    lines = sl["cover_title"]; lh = 175
+    y = H // 2 - (len(lines) * lh) // 2
     for i, ln in enumerate(lines):
-        text(d, (cx, y + i * 170), ln, fit(ln, "Black", 150, W - 100), YEL if i < len(lines) - 1 or len(lines) == 1 else WHITE, stroke=12)
+        text(d, (cx, y + i * lh), ln, fit(ln, "Black", 155, W - 90), YEL if i == len(lines) - 1 else WHITE, stroke=12)
+    if sl.get("cover_sub"):
+        text(d, (cx, y + len(lines) * lh + 10), sl["cover_sub"], fit(sl["cover_sub"], "Black", 66, W - 200), WHITE, stroke=7)
     img.convert("RGB").save(out, quality=92)
