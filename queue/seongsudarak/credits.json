@@ -1,0 +1,28 @@
+{
+ "shop": "성수다락",
+ "ig": "seongsudarak",
+ "address_kakao": "서울 성동구 뚝섬로9길 20 2층",
+ "permission": "2026-12-07 17:47 DM 회신 '넵 출처 표기 및 가게명 언급해주시면 사용해도 괜찮습니다! 링크 공유해주시면 더욱 감사드리겠습니다'",
+ "conditions": "사진 출처(@seongsudarak)·가게명 표기 필수, 게시 후 링크 공유 요청",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/2092039626)",
+ "photos": [
+  "raw_01",
+  "raw_02",
+  "raw_04",
+  "raw_05",
+  "raw_06",
+  "raw_07",
+  "raw_08",
+  "raw_09",
+  "raw_10",
+  "raw_11",
+  "raw_12",
+  "raw_13",
+  "raw_14",
+  "raw_15",
+  "raw_16"
+ ],
+ "excluded": {
+  "raw_03": "대기 손님 얼굴이 보임"
+ }
+}
