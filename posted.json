@@ -112,5 +112,25 @@
   ],
   "music": "pixabay/kpop_upbeat.mp3",
   "tagged": "@seongsudarak"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "저녁(18:57)",
+  "category": "후기형",
+  "type": "후기형",
+  "topic": "배다골 베이커리하우스 (고양 정원 베이커리카페·크리스마스 트리)",
+  "folder": "posts/2026-12-08-baedagol",
+  "status": "발행 완료",
+  "carousel_id": "18128054792515698",
+  "reel_id": "18129076685019773",
+  "story_id": "18086536469401386",
+  "threads_post_id": "18229253728343394",
+  "threads_reply_ids": [
+   "18115666937233855",
+   "18170702113489754",
+   "18122646152008943"
+  ],
+  "music": "commons/i_feel_you.mp3",
+  "tagged": "@baedagol_bakery_haus"
  }
 ]
