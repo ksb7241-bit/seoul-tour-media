@@ -17,11 +17,11 @@ def fit(s, w, size, maxw):
     while size > 20 and font(w, size).getlength(s) > maxw: size -= 3
     return font(w, size)
 
-def cover(path, W, H):
+def cover(path, W, H, fx=0.5):  # fx: 가로 크롭 중심(0~1)
     im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
     sc = max(W / im.width, H / im.height)
     im = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
-    l, t = (im.width - W) // 2, (im.height - H) // 2
+    l, t = int(min(max(im.width * fx - W / 2, 0), im.width - W)), (im.height - H) // 2
     return im.crop((l, t, l + W, t + H)).convert("RGBA")
 
 def shade(img, top=0.0, bottom=0.62):
@@ -43,7 +43,7 @@ def pin(d, x, y, r=22):
     d.ellipse([x - 8, y - 18, x + 8, y - 2], fill=BLACK)
 
 def render(sl, W, H, idx, total, credit, mode):
-    img = shade(cover(sl["photo"], W, H), top=0.45)
+    img = shade(cover(sl["photo"], W, H, sl.get("fx", 0.5)), top=0.45)
     d = ImageDraw.Draw(img); cx = W // 2
     WW = W if mode == "feed" else W - 240  # 릴스·스토리는 좌우 여백을 똑같이 넓혀 가운데 정렬 유지
     text(d, (cx, 56), "SEOUL TOUR · 서울투어", font("Bold", 28), WHITE, stroke=2)
@@ -98,7 +98,7 @@ def reel_cover(sl, out, credit=""):
     """릴스 썸네일(9:16). 타이틀(훅)을 크게, 업체명은 작게. 프로필 그리드(가운데 3:4) 안에 들어오게 화면 가운데 배치.
     sl: cover_title(줄 리스트, 크게), cover_sub(업체명, 작게), photo"""
     W, H = 1080, 1920
-    img = cover(sl["photo"], W, H)
+    img = cover(sl["photo"], W, H, sl.get("fx", 0.5))
     img = Image.alpha_composite(img, Image.new("RGBA", (W, H), (0, 0, 0, 95)))
     d = ImageDraw.Draw(img); cx = W // 2
     lines = sl["cover_title"]; lh = 175
