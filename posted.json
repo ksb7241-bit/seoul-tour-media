@@ -91,5 +91,26 @@
    "17917229883589840"
   ],
   "music": "pixabay/kpop_upbeat.mp3"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "오전(11:58)",
+  "category": "후기형",
+  "type": "후기형",
+  "topic": "성수다락 (성수동 오므라이스·파스타)",
+  "folder": "posts/2026-12-08-seongsudarak",
+  "status": "발행 완료",
+  "carousel_id": "18140597824776529",
+  "reel_id": "18386988124300872",
+  "story_id": "17898036516617444",
+  "threads_post_id": "18133891255879022",
+  "threads_reply_ids": [
+   "18123179885102442",
+   "18022548575966525",
+   "17928549825442917",
+   "18135761320756549"
+  ],
+  "music": "pixabay/kpop_upbeat.mp3",
+  "tagged": "@seongsudarak"
  }
 ]
