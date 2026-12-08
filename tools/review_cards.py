@@ -49,10 +49,11 @@ def render(sl, W, H, idx, total, credit, mode):
     text(d, (cx, 56), "SEOUL TOUR · 서울투어", font("Bold", 28), WHITE, stroke=2)
     if mode == "feed": text(d, (W - 50, 56), f"{idx+1}/{total}", font("Bold", 26), WHITE, stroke=2, anchor="rm")
     k = sl.get("kind", "photo"); base = H - 120 if mode == "feed" else int(H * 0.62)  # 릴스·스토리는 화면 가운데쯤(하단 UI·오른쪽 버튼 위)
+    if mode == "feed" and sl.get("feed_base"): base = sl["feed_base"]  # 피드 글씨를 위로 올릴 때
     if k == "cover":
         text(d, (cx, base - 300), sl["hook"], fit(sl["hook"], "Black", 52, WW - 90), WHITE, stroke=6)
         text(d, (cx, base - 190), sl["title"], fit(sl["title"], "Black", 120, WW - 80), YEL, stroke=10)
-        aw = font("Black", 50).getlength(sl["addr"])
+        aw = fit(sl["addr"], "Black", 50, WW - 200).getlength(sl["addr"])
         pin(d, int(cx - aw / 2 - 45), base - 70)
         text(d, (cx + 20, base - 72), sl["addr"], fit(sl["addr"], "Black", 50, WW - 200), WHITE, stroke=6)
         text(d, (cx, base + 5), sl["park"], font("Black", 40), WHITE, stroke=5)
