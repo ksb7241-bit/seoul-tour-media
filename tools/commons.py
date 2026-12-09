@@ -1,5 +1,5 @@
 import sys, json, urllib.request, urllib.error, urllib.parse, re
-UA={"User-Agent":"SeoulTourBot/1.0 (github.com/ksb7241-bit)"}
+UA={"User-Agent":"SeoulTourMedia/1.1 (https://github.com/ksb7241-bit/seoul-tour-media; ksb7241@users.noreply.github.com) curl/8"}
 def search(q, n=15):
     p={"action":"query","format":"json","generator":"search","gsrsearch":f"filetype:bitmap {q}","gsrnamespace":6,"gsrlimit":n,
        "prop":"imageinfo","iiprop":"url|size|extmetadata","iiurlwidth":1600}
