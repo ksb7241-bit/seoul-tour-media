@@ -1,0 +1,60 @@
+{
+ "shop": "다이닝 목로 성수점",
+ "ig": "mokroe_official",
+ "address_kakao": "서울 성동구 연무장7가길 1 1층",
+ "permission": "2026-12-09 DM 회신 '안녕하세요:) 네, 사용해주셔도 괜찮습니다! 감사합니다ㅎㅎ' (@mokroe_official 브랜드 계정)",
+ "conditions": "사진 출처(@mokroe_official) 표기, 게시물에 계정 태그",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/1263750578). 인스타 원본은 브라우저 도구가 서명된 CDN 주소를 가려 못 받음",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/76DABC74C4004F54BE77D56A646869AF"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/2ABA12E3EA0A4A4DA3710463C8EE9DAC"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/AE3B245481924C5497D52CC9A6BFA5C4"
+  },
+  {
+   "file": "raw_04.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/85E9E625CB37459498F3CE45B8789088"
+  },
+  {
+   "file": "raw_05.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/5049DADE6F84448780BEB696D1B0CA3A"
+  },
+  {
+   "file": "raw_06.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/780BBC442E724B709272C3E63CB812A4"
+  },
+  {
+   "file": "raw_07.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/9CC84410B8C841FF8F9C2CC179CF10AD"
+  },
+  {
+   "file": "raw_08.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/FAA1794A9495451899D9D7DBC7BBB3CD"
+  },
+  {
+   "file": "raw_09.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/33EA170C6E9546058B4364471639ABFE"
+  },
+  {
+   "file": "raw_10.jpg",
+   "source": "@mokroe_official",
+   "url": "https://t1.kakaocdn.net/mystore/7A6680BE5DAC4CDBAE6E90FB644DEF9A"
+  }
+ ]
+}

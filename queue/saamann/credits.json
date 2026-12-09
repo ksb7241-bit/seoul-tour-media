@@ -1,0 +1,62 @@
+{
+ "shop": "사만 커피 로스터스",
+ "ig": "saamann.coffee.roasters",
+ "address_kakao": "서울 성북구 성북로6길 2-2 1층",
+ "permission": "2026-12-09 09:32 DM 회신 '네' '감사합니다'",
+ "kakao": "place.map.kakao.com/332933530 (매장주 사진 없음)",
+ "conditions": "사진 출처(@saamann.coffee.roasters) 표기, 게시물에 계정 태그",
+ "status": "download_blocked",
+ "note": "인스타 원본 이미지 주소(서명된 cdninstagram URL)를 브라우저 도구가 가려서 내려받지 못함. 카카오맵 매장주 제공 사진도 없음. 아래 게시물 첫 장을 골라 둠 — 수동 저장 필요",
+ "photos": [
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/Def2UZtk40b/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/Dbsv7P6E26M/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DSoAzojk3gS/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DSkGnvvE-Yi/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DRvbZxok68Q/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DRO0LeYk8he/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DQ5NMuKEwxD/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DPYo-Fwk1uF/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DLSJ_8-zw6b/"
+  },
+  {
+   "file": null,
+   "source": "@saamann.coffee.roasters",
+   "post": "https://www.instagram.com/p/DHGD4rnTZoq/"
+  }
+ ]
+}

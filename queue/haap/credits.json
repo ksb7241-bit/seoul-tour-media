@@ -1,0 +1,52 @@
+{
+ "shop": "합 원서점",
+ "ig": "haap2010",
+ "address_kakao": "서울 종로구 율곡로 83 아라리오뮤지엄 인 스페이스 신관 2층",
+ "permission": "2026-12-09 DM 회신 '이렇게 물어봐 주셔서 감사합니다. 사용하셔도 좋습니다^^'",
+ "kakao": "place.map.kakao.com/779406662 (매장주 사진 없음, 업체제공 4장)",
+ "conditions": "사진 출처(@haap2010) 표기, 게시물에 계정 태그",
+ "status": "download_blocked",
+ "note": "인스타 원본 이미지 주소(서명된 cdninstagram URL)를 브라우저 도구가 가려서 내려받지 못함. 카카오맵 매장주 제공 사진도 없음. 아래 게시물 첫 장을 골라 둠 — 수동 저장 필요",
+ "photos": [
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DfvlYb4D-F5/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DfbBdykDwpd/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DdfAF6hkndr/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/Dc4qyD4D88r/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DcLzsHoyKDX/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/Da6Y8RwEh47/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DZ6Qff0j2MM/"
+  },
+  {
+   "file": null,
+   "source": "@haap2010",
+   "post": "https://www.instagram.com/p/DY4YGPPv5lI/"
+  }
+ ]
+}

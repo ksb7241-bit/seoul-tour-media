@@ -1,0 +1,38 @@
+{
+ "shop": "고사리 익스프레스 신당",
+ "ig": "gosariexpress",
+ "address_kakao": "서울 중구 퇴계로85길 12-10 1층 101호",
+ "permission": "2026-12-09 DM 회신 '네 감사합니다~'",
+ "conditions": "사진 출처(@gosariexpress) 표기, 게시물에 계정 태그",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/173951940) — 매장주 사진이 6장뿐(1장은 소스 광고 포스터라 제외), 음식 사진 없음. 인스타 원본은 브라우저 도구가 서명된 CDN 주소를 가려 못 받음",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@gosariexpress",
+   "url": "https://t1.kakaocdn.net/mystore/C86BDB21FF4D4ECDAE4907173339439B"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@gosariexpress",
+   "url": "https://t1.kakaocdn.net/mystore/70E05895223543B5834A185592BB33DD"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@gosariexpress",
+   "url": "https://t1.kakaocdn.net/mystore/E9FC7B19623E4878A7E9B1B95D19C2BE"
+  },
+  {
+   "file": "raw_04.jpg",
+   "source": "@gosariexpress",
+   "url": "https://t1.kakaocdn.net/mystore/DADE70FC68E949C9B635BC6FA99A90DE"
+  },
+  {
+   "file": "raw_05.jpg",
+   "source": "@gosariexpress",
+   "url": "https://t1.kakaocdn.net/mystore/CCF030212047450B9485A4CB0B5BF3BA"
+  }
+ ],
+ "excluded": {
+  "F5D09EB0A2A04202861C6807C8B9F391": "고사리 오일 파스타 소스 광고 포스터"
+ }
+}
