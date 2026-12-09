@@ -155,5 +155,21 @@
    "18129574966903476"
   ],
   "music": "commons/shining_ending.mp3"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "점심",
+  "category": "생활정보",
+  "type": "정보형",
+  "topic": "교통비 50% 환급 시간표 (모두의카드·K-패스 시차시간 +30%p 12월까지·정액형 기준금액·기후동행패스·신청법)",
+  "folder": "posts/2026-12-09-transit-refund",
+  "status": "발행 완료",
+  "note": "후기 대기 가게 없음 → 정보형 대체",
+  "carousel_id": "18138510403788105",
+  "reel_id": "18006584892042928",
+  "story_id": "17873518167660345",
+  "threads_post_id": "18057327530816821",
+  "threads_reply_ids": [],
+  "music": "commons/return_to_the_basis.mp3"
  }
 ]
