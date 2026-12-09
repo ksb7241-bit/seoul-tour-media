@@ -1,0 +1,29 @@
+{
+  "prepared": true,
+  "prepared_note": "계정 주인이 2026-12-09 채팅에서 직접 만들어 '12/10 후기형 1(점심)'에 올리라고 지시한 완성 게시물. 새로 만들지 말고 이 폴더 파일을 그대로 발행한다.",
+  "publish_date": "2026-12-10",
+  "slot": "점심",
+  "type": "후기형",
+  "category": "팝업",
+  "topic": "샤넬 홀리데이 팝업 성수 (썰매·계단 포토존·N°5 시향·산장 라운지·스탬프 기프트)",
+  "photo_credit": "@luvinn_ (계정 주인 본인 계정, 사진·영상 직접 촬영, 사용 허락 불필요)",
+  "store_tag": null,
+  "store_tag_note": "브랜드 공식 계정 태그·공동 게시물 없음. 출처 @luvinn_ 만 표기",
+  "user_tags": [{"username": "luvinn_", "x": 0.5, "y": 0.9}],
+  "facts_source": [
+    "https://www.vogue.co.kr/?p=895896",
+    "https://www.harpersbazaar.co.kr/article/1912420",
+    "https://www.elle.co.kr/article/1913381"
+  ],
+  "files": {
+    "carousel": ["feed/01.jpg", "feed/02.jpg", "feed/03.jpg", "feed/04.jpg", "feed/05.jpg", "feed/06.jpg", "feed/07.jpg", "feed/08.jpg", "feed/09.jpg", "feed/10.jpg"],
+    "carousel_caption": "caption.txt",
+    "reel": "reel.mp4",
+    "reel_caption": "reel_caption.txt",
+    "reel_cover": "cover.jpg",
+    "story": "story.jpg",
+    "threads": "threads.json"
+  },
+  "music": "commons/post_yes.mp3",
+  "music_note": "CC0 (Soft and Furious – Post Yes), 표기 불필요. 릴스 영상에 이미 들어 있음"
+}
