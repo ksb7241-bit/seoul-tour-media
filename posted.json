@@ -177,5 +177,19 @@
    "17897911416438466"
   ],
   "music": "commons/return_to_the_basis.mp3"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "저녁",
+  "category": "놀거리",
+  "type": "정보형",
+  "topic": "서울라이트 광화문 가이드 (미디어파사드 시간표·광장 빛 작품 4·통합 개막식·2027 신년 카운트다운)",
+  "folder": "posts/2026-12-09-seoul-light-gwanghwamun",
+  "status": "발행 중(스레드 대기)",
+  "note": "후기 대기 가게 없음 → 정보형 대체",
+  "carousel_id": "18086707694397697",
+  "reel_id": "18060671567579808",
+  "story_id": "18358693069264226",
+  "music": "commons/next_time.mp3"
  }
 ]
