@@ -245,5 +245,28 @@
   ],
   "music": "commons/post_yes.mp3",
   "tagged": "@luvinn_"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "저녁",
+  "category": "맛집 후기",
+  "type": "후기형",
+  "topic": "다이닝 목로 성수점 (연어&타다끼·곱창전골·연어 숙성회·수제 가지튀김)",
+  "folder": "posts/2026-12-10-mokroe",
+  "status": "발행 완료",
+  "carousel_id": "18155387122480627",
+  "reel_id": "17963518665015776",
+  "story_id": "18113125487337544",
+  "threads_post_id": "18094621997255244",
+  "threads_reply_ids": [
+   "18108691457160462",
+   "18102439742448384",
+   "18101436422556991",
+   "18141763465629427",
+   "17967814134219249"
+  ],
+  "music": "commons/soda_mozza.mp3",
+  "tagged": "@mokroe_official",
+  "note": "카카오맵 매장주 사진(@mokroe_official DM 허락). 방문객 허락 사진 없음"
  }
 ]
