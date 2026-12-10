@@ -268,5 +268,28 @@
   "music": "commons/soda_mozza.mp3",
   "tagged": "@mokroe_official",
   "note": "카카오맵 매장주 사진(@mokroe_official DM 허락). 방문객 허락 사진 없음"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "아침",
+  "category": "놀거리",
+  "type": "정보형",
+  "topic": "서울광장 스케이트장 2026-27 가이드 (오늘 10시 예약 오픈·1,000원·금토 야간 연장·SEOUL ON ICE 변화·운영 중단 조건)",
+  "folder": "posts/2026-12-11-seoul-plaza-ice-rink",
+  "status": "발행 완료",
+  "carousel_id": "17921033499263045",
+  "reel_id": "18093908198254483",
+  "story_id": "17873043243659813",
+  "threads_post_id": "18103722389407016",
+  "threads_reply_ids": [
+   "17995045271867605",
+   "18129080305914873",
+   "17935036701429744",
+   "18105599330065948",
+   "18189039547424382",
+   "18138116467685064",
+   "17916708063664059"
+  ],
+  "music": "commons/monkeys_spinning.mp3"
  }
 ]
