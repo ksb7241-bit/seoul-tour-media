@@ -361,5 +361,19 @@
   ],
   "music": "commons/stringed_disco.mp3",
   "note": "아침 정보형. Wikimedia Commons 장소 자료사진(세종문화회관·노들섬·서울로 7017). 해치마당·오간수교는 사진 없어 캡션·타래만 언급, '사진 요청(댓글)'에 요청 줄 추가"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "점심",
+  "type": "정보형",
+  "category": "할인정보",
+  "topic": "고궁 0원·천원 겨울 산책 (경복궁·창덕궁·덕수궁·종묘 요금·휴궁일·겨울 관람시간·0원 입장 조건·12/30 문화가 있는 날)",
+  "folder": "posts/2026-12-12-palace-winter-free",
+  "ig_carousel_id": "18006721383042286",
+  "ig_reel_id": "18234181516336594",
+  "ig_story_id": "17934506178425373",
+  "threads_post_id": null,
+  "music": "commons/incredible_you.mp3",
+  "note": "점심 후기형 자리였으나 후기 대기 가게 없음(사진 확보된 허락 가게 모두 발행) → 정보형 대체"
  }
 ]
