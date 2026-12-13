@@ -13,6 +13,7 @@
                         credit="사진: @seongsudarak", page="01/08")
   img.save("feed/01.jpg", quality=92)
 """
+import re
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 F = "/usr/share/fonts/opentype/noto/NotoSansCJK-%s.ttc"
@@ -139,7 +140,7 @@ def editorial_slide(photo, title, label="", rows=(), sub=(), credit="", page="",
     fk, fv = _font("Bold", 28), _font("Bold", 40)
     for r in reversed(list(rows)):
         k, v = (r if isinstance(r, (list, tuple)) else ("", r))
-        if isinstance(r, (list, tuple)) and (len(k) > 6 or "원" in v):   # 메뉴형: 이름 왼쪽, 가격 오른쪽
+        if isinstance(r, (list, tuple)) and (len(k) > 6 or re.search(r"\d[\d,]*\s*원", v)):   # 메뉴형: 이름 왼쪽, 가격 오른쪽
             d.text((M, y), k, font=fv, fill=WHITE, anchor="ls")
             d.text((W - M, y), v, font=fv, fill=ACC, anchor="rs")
         elif k:
