@@ -3,6 +3,7 @@
 spec: {"credit": "...", "slides": [{"photo": path, "hook": str, "title": str, "addr": str, "park": str, "kind": "cover|photo|menu|end", ...}]}
 """
 import json, sys, os, re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 F = "/usr/share/fonts/opentype/noto/NotoSansCJK-%s.ttc"
@@ -43,6 +44,11 @@ def pin(d, x, y, r=22):
     d.ellipse([x - 8, y - 18, x + 8, y - 2], fill=BLACK)
 
 def render(sl, W, H, idx, total, credit, mode):
+    if mode == "feed" and sl.get("kind", "photo") == "cover":  # 캐러셀 표지: 에디토리얼 스타일(12/13 지시)
+        from feed_cover import editorial_cover
+        return editorial_cover(sl["photo"], title=sl.get("feed_title") or [sl["hook"], sl["title"]],
+                               label=sl.get("label", ""), sub=sl.get("feed_sub") or [x for x in (sl.get("addr"), sl.get("park")) if x],
+                               credit=credit, page=f"{idx+1:02d}/{total:02d}", fx=sl.get("fx", 0.5))
     img = shade(cover(sl["photo"], W, H, sl.get("fx", 0.5)), top=0.45)
     d = ImageDraw.Draw(img); cx = W // 2
     WW = W if mode == "feed" else W - 240  # 릴스·스토리는 좌우 여백을 똑같이 넓혀 가운데 정렬 유지
