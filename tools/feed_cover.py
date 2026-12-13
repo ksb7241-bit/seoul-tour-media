@@ -1,6 +1,7 @@
 """캐러셀(피드 4:5) 1장(표지) 전용 디자인 — 계정 주인 지시 12/13 (참고: @ddmguide 그리드 스타일, 12/13 2차: 제목 Black 굵기·줄간격 좁게, 기준일 태그 박스 옵션 tag=).
 사진을 꽉 채우고, 아래쪽을 어둡게 그라데이션한 뒤 글씨를 왼쪽 정렬로 아래에 둔다.
-  - 작은 라벨(위치·분류) → 큰 흰 제목 2줄(테두리 없음, 굵은 고딕) → 작은 설명 1~2줄 → 맨 아래 출처(왼쪽)·쪽수(오른쪽)
+  - 민트 라벨 칩(동네·분류) → 큰 제목 2줄(첫 줄 흰색, 마지막 줄 민트, 테두리 없음) → 작은 설명 1~2줄 → 맨 아래 왼쪽 출처, 오른쪽 위 쪽수 알약
+  - 다른 계정과 똑같아 보이지 않게(12/13 지시) 민트 칩·민트 강조 줄·쪽수 알약을 서울투어 고유 요소로 쓴다.
   - 노란색·굵은 검정 테두리 글씨는 쓰지 않는다(그건 릴스 썸네일 전용).
 릴스(9:16) 장면과 릴스 썸네일(reel_cover)은 기존 디자인 그대로 둔다.
 
@@ -17,6 +18,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 F = "/usr/share/fonts/opentype/noto/NotoSansCJK-%s.ttc"
 def _font(w, s): return ImageFont.truetype(F % w, s, index=1)
 WHITE = (255, 255, 255)
+ACC = (126, 242, 210)   # 서울투어 민트(브랜드 색)
+INK = (14, 34, 30)
 
 
 def _photo(src, W, H, fx=0.5, fy=0.5):
@@ -60,7 +63,7 @@ def _fit(lines, weight, size, maxw, minsize=56):
     return _font(weight, size)
 
 
-def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="SEOUL TOUR", tag="",
+def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="SEOUL TOUR · 서울투어", tag="",
                     W=1080, H=1350, fx=0.5, fy=0.5):
     """title: 1~3줄 리스트(2줄 권장, 줄당 12자 안팎). sub: 0~2줄. 모두 왼쪽 정렬."""
     img = _shade(_photo(photo, W, H, fx, fy))
@@ -78,8 +81,10 @@ def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="S
     y = H - 46
     if credit:
         d.text((M, y), credit, font=_font("Regular", 22), fill=(215, 215, 215), anchor="lm")
-    if page:
-        d.text((W - M, y), page, font=_font("Regular", 22), fill=(215, 215, 215), anchor="rm")
+    if page:  # 서울투어 고유: 쪽수는 오른쪽 위 둥근 알약
+        fp = _font("Bold", 24); pw = fp.getlength(page)
+        d.rounded_rectangle([W - M - pw - 28, 32, W - M, 72], 20, fill=(0, 0, 0, 140))
+        d.text((W - M - 14, 52), page, font=fp, fill=WHITE, anchor="rm")
     y -= 54
     # 설명 줄 (아래에서 위로)
     fs = _font("Bold", 34)
@@ -90,13 +95,15 @@ def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="S
     # 제목 (아래에서 위로)
     ft = _fit(title, "Black", 104, maxw)
     lh = int(ft.size * 1.12)
-    for line in reversed(title):
-        _draw_tracked(d, M, y, line, ft, WHITE)
+    for i, line in enumerate(reversed(title)):
+        _draw_tracked(d, M, y, line, ft, ACC if i == 0 and len(title) > 1 else WHITE)  # 마지막 줄은 민트 강조
         y -= lh
     # 라벨
     if label:
-        y += lh - ft.size - 22
-        d.text((M, y), label, font=_font("Bold", 28), fill=(235, 235, 235), anchor="ls")
+        y += lh - ft.size - 34
+        fl = _font("Bold", 26); lw = fl.getlength(label)
+        d.rounded_rectangle([M, y - 30, M + lw + 32, y + 12], 21, fill=ACC)
+        d.text((M + 16, y - 9), label, font=fl, fill=INK, anchor="lm")
     return img.convert("RGB")
 
 
