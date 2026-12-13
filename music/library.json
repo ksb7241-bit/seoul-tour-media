@@ -248,5 +248,49 @@
   "license": "CC0",
   "name": "Youre Magic – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_01_-_Youre_Magic.ogg"
+ },
+ {
+  "file": "commons/game_on.mp3",
+  "mood": [
+   "popup",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Game On – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_02_-_Game_On.ogg"
+ },
+ {
+  "file": "commons/with_you.mp3",
+  "mood": [
+   "date",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "With You – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_03_-_With_You.ogg"
+ },
+ {
+  "file": "commons/saint_wave.mp3",
+  "mood": [
+   "date",
+   "food"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Saint Wave – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_04_-_Saint_Wave.ogg"
+ },
+ {
+  "file": "commons/shake_me_baby.mp3",
+  "mood": [
+   "popup",
+   "food"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Shake me Baby – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Shake_me_Baby.ogg"
  }
 ]
