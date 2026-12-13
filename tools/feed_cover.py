@@ -1,4 +1,4 @@
-"""캐러셀(피드 4:5) 1장(표지) 전용 디자인 — 계정 주인 지시 12/13 (참고: @ddmguide 그리드 스타일).
+"""캐러셀(피드 4:5) 1장(표지) 전용 디자인 — 계정 주인 지시 12/13 (참고: @ddmguide 그리드 스타일, 12/13 2차: 제목 Black 굵기·줄간격 좁게, 기준일 태그 박스 옵션 tag=).
 사진을 꽉 채우고, 아래쪽을 어둡게 그라데이션한 뒤 글씨를 왼쪽 정렬로 아래에 둔다.
   - 작은 라벨(위치·분류) → 큰 흰 제목 2줄(테두리 없음, 굵은 고딕) → 작은 설명 1~2줄 → 맨 아래 출처(왼쪽)·쪽수(오른쪽)
   - 노란색·굵은 검정 테두리 글씨는 쓰지 않는다(그건 릴스 썸네일 전용).
@@ -41,45 +41,62 @@ def _shade(img, start=0.42, strength=0.82):
     return Image.alpha_composite(img, ov)
 
 
+TRACK = -0.045  # 제목 자간(글자 크기 비율) — 촘촘하게
+
+
+def _tw(f, s):
+    return sum(f.getlength(c) for c in s) + TRACK * f.size * (len(s) - 1)
+
+
+def _draw_tracked(d, x, y, s, f, fill):
+    for c in s:
+        d.text((x, y), c, font=f, fill=fill, anchor="ls")
+        x += f.getlength(c) + TRACK * f.size
+
+
 def _fit(lines, weight, size, maxw, minsize=56):
-    while size > minsize and max(_font(weight, size).getlength(l) for l in lines) > maxw:
+    while size > minsize and max(_tw(_font(weight, size), l) for l in lines) > maxw:
         size -= 2
     return _font(weight, size)
 
 
-def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="SEOUL TOUR",
+def editorial_cover(photo, title, label="", sub=(), credit="", page="", brand="SEOUL TOUR", tag="",
                     W=1080, H=1350, fx=0.5, fy=0.5):
     """title: 1~3줄 리스트(2줄 권장, 줄당 12자 안팎). sub: 0~2줄. 모두 왼쪽 정렬."""
     img = _shade(_photo(photo, W, H, fx, fy))
     d = ImageDraw.Draw(img)
     M = 64                      # 좌우 여백
     maxw = W - 2 * M
-    # 맨 위 작은 브랜드
-    d.text((M, 52), brand, font=_font("Bold", 24), fill=(255, 255, 255, 230), anchor="lm")
+    # 맨 위 왼쪽: 작은 브랜드 또는 기준일 태그(박스)
+    if tag:
+        ft_ = _font("Bold", 24); w_ = ft_.getlength(tag)
+        d.rectangle([M - 10, 34, M + w_ + 10, 70], fill=(0, 0, 0, 150))
+        d.text((M, 52), tag, font=ft_, fill=WHITE, anchor="lm")
+    else:
+        d.text((M, 52), brand, font=_font("Bold", 24), fill=(255, 255, 255, 230), anchor="lm")
     # 맨 아래: 출처(왼쪽) · 쪽수(오른쪽)
     y = H - 46
     if credit:
         d.text((M, y), credit, font=_font("Regular", 22), fill=(215, 215, 215), anchor="lm")
     if page:
         d.text((W - M, y), page, font=_font("Regular", 22), fill=(215, 215, 215), anchor="rm")
-    y -= 58
+    y -= 54
     # 설명 줄 (아래에서 위로)
-    fs = _font("Medium", 34)
+    fs = _font("Bold", 34)
     for line in reversed(list(sub)):
         d.text((M, y), line, font=fs, fill=(240, 240, 240), anchor="ls")
-        y -= 48
-    y -= 16
+        y -= 46
+    y -= 22
     # 제목 (아래에서 위로)
-    ft = _fit(title, "Bold", 92, maxw)
-    lh = int(ft.size * 1.18)
+    ft = _fit(title, "Black", 104, maxw)
+    lh = int(ft.size * 1.12)
     for line in reversed(title):
-        d.text((M + 2, y + 3), line, font=ft, fill=(0, 0, 0, 110), anchor="ls")  # 아주 옅은 그림자
-        d.text((M, y), line, font=ft, fill=WHITE, anchor="ls")
+        _draw_tracked(d, M, y, line, ft, WHITE)
         y -= lh
     # 라벨
     if label:
-        y += lh - ft.size - 26
-        d.text((M, y), label, font=_font("Medium", 30), fill=(235, 235, 235), anchor="ls")
+        y += lh - ft.size - 22
+        d.text((M, y), label, font=_font("Bold", 28), fill=(235, 235, 235), anchor="ls")
     return img.convert("RGB")
 
 
