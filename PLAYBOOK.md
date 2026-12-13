@@ -71,3 +71,6 @@
   - 제목은 궁금하게 만드는 한 문장(예: "성수 골목 2층에 숨은 / 다락방 이탈리안", "청량리에서 / 목동까지 간다?").
   - 후기형은 review_cards.py 가 자동 적용(spec에 feed_title, label, feed_sub 를 넣으면 그 문구 사용). 정보형은 make_cards 표지에서 editorial_cover 를 호출한다.
 - **릴스 장면과 릴스 썸네일(reel_cover)은 기존 디자인 그대로**(가운데 큰 노랑·흰 테두리 글씨).
+- **캐러셀 2장부터**(본문·메뉴·정보·마지막 장)도 표지와 어울리게 `tools/feed_cover.py` 의 `editorial_slide()` 로 만든다(12/13 지시): 왼쪽 아래 배치, 민트 칩(번호 01·02… / MENU / INFO / SAVE), 굵은 제목 1~2줄(마지막 줄 민트), 그 아래 내용 줄(항목은 민트 작은 글씨·내용은 흰 글씨, 메뉴는 이름 왼쪽·가격 오른쪽 민트), 줄 사이 얇은 구분선, 왼쪽 아래 출처, 오른쪽 위 쪽수 알약. 글이 많은 장은 dark=True.
+  - 후기형은 review_cards.py 가 자동 적용(kind: photo/menu/info/end). 정보형은 make_cards 에서 표지 editorial_cover, 본문 editorial_slide(label="01"…, title=[장소명], rows=[("날짜",…),("시간",…),("장소",…),("포인트",…)]) 로 만든다.
+  - 릴스 장면은 기존 가운데 배치 그대로.

@@ -111,3 +111,60 @@ if __name__ == "__main__":
     import sys, json
     a = json.loads(sys.argv[2])
     editorial_cover(sys.argv[1], **a).save(sys.argv[3], quality=92)
+
+
+def editorial_slide(photo, title, label="", rows=(), sub=(), credit="", page="",
+                    brand="SEOUL TOUR · 서울투어", W=1080, H=1350, fx=0.5, fy=0.5, dark=False):
+    """캐러셀 2장부터(본문·메뉴·마지막 장) — 표지와 같은 왼쪽 아래 배치·민트 요소.
+    label: 민트 칩(예: '01', '메뉴', '위치·주차'), title: 1~2줄 리스트(마지막 줄 민트),
+    rows: [(항목, 내용)] 또는 [내용] — 항목은 민트 작은 글씨, 내용은 흰 글씨. 메뉴는 (메뉴명, 가격).
+    dark=True 면 사진을 더 어둡게(글이 많은 장)."""
+    img = _shade(_photo(photo, W, H, fx, fy), start=0.25 if dark or len(rows) > 3 else 0.38,
+                 strength=0.9 if dark or len(rows) > 3 else 0.84)
+    d = ImageDraw.Draw(img)
+    M = 64; maxw = W - 2 * M
+    d.text((M, 52), brand, font=_font("Bold", 24), fill=(255, 255, 255, 230), anchor="lm")
+    if page:
+        fp = _font("Bold", 24); pw = fp.getlength(page)
+        d.rounded_rectangle([W - M - pw - 28, 32, W - M, 72], 20, fill=(0, 0, 0, 140))
+        d.text((W - M - 14, 52), page, font=fp, fill=WHITE, anchor="rm")
+    y = H - 46
+    if credit:
+        d.text((M, y), credit, font=_font("Regular", 22), fill=(215, 215, 215), anchor="lm")
+    y -= 54
+    fs = _font("Bold", 30)
+    for line in reversed(list(sub)):
+        d.text((M, y), line, font=fs, fill=(225, 225, 225), anchor="ls"); y -= 42
+    if sub: y -= 14
+    fk, fv = _font("Bold", 28), _font("Bold", 40)
+    for r in reversed(list(rows)):
+        k, v = (r if isinstance(r, (list, tuple)) else ("", r))
+        if isinstance(r, (list, tuple)) and (len(k) > 6 or "원" in v):   # 메뉴형: 이름 왼쪽, 가격 오른쪽
+            d.text((M, y), k, font=fv, fill=WHITE, anchor="ls")
+            d.text((W - M, y), v, font=fv, fill=ACC, anchor="rs")
+        elif k:
+            d.text((M, y), k, font=fk, fill=ACC, anchor="ls")
+            d.text((M + 150, y), v, font=_fitw(v, 40, maxw - 150), fill=WHITE, anchor="ls")
+        else:
+            d.text((M, y), v, font=_fitw(v, 40, maxw), fill=WHITE, anchor="ls")
+        d.line([(M, y + 18), (W - M, y + 18)], fill=(255, 255, 255, 60), width=1)
+        y -= 66
+    if rows: y -= 20
+    ft = _fit(title, "Black", 92, maxw)
+    lh = int(ft.size * 1.12)
+    for i, line in enumerate(reversed(title)):
+        _draw_tracked(d, M, y, line, ft, ACC if i == 0 and len(title) > 1 else WHITE)
+        y -= lh
+    if label:
+        y += lh - ft.size - 34
+        fl = _font("Bold", 26); lw = fl.getlength(label)
+        d.rounded_rectangle([M, y - 30, M + lw + 32, y + 12], 21, fill=ACC)
+        d.text((M + 16, y - 9), label, font=fl, fill=INK, anchor="lm")
+    return img.convert("RGB")
+
+
+def _fitw(s, size, maxw):
+    f = _font("Bold", size)
+    while size > 24 and f.getlength(s) > maxw:
+        size -= 2; f = _font("Bold", size)
+    return f

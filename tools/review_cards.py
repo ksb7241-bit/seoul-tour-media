@@ -49,6 +49,20 @@ def render(sl, W, H, idx, total, credit, mode):
         return editorial_cover(sl["photo"], title=sl.get("feed_title") or [sl["hook"], sl["title"]],
                                label=sl.get("label", ""), sub=sl.get("feed_sub") or [x for x in (sl.get("addr"), sl.get("park")) if x],
                                credit=credit, page=f"{idx+1:02d}/{total:02d}", fx=sl.get("fx", 0.5))
+    if mode == "feed":  # 캐러셀 2장부터도 표지와 같은 왼쪽 아래 배치(12/13 지시)
+        from feed_cover import editorial_slide
+        k = sl.get("kind", "photo"); pg = f"{idx+1} / {total}"
+        if k == "menu":
+            return editorial_slide(sl["photo"], title=[sl["title"]], label="MENU", rows=[tuple(x) for x in sl["items"]],
+                                   sub=[sl["note"]] if sl.get("note") else [], credit=credit, page=pg, dark=True, fx=sl.get("fx", 0.5))
+        if k == "end":
+            t = sl["title"] if isinstance(sl["title"], list) else sl["title"].split("\n")
+            return editorial_slide(sl["photo"], title=t, label="SAVE", rows=sl.get("lines", []), credit=credit, page=pg, fx=sl.get("fx", 0.5))
+        if k == "info":
+            return editorial_slide(sl["photo"], title=sl.get("feed_title") or [sl["title"]], label="INFO", rows=[tuple(x) for x in sl["rows"]],
+                                   credit=credit, page=pg, dark=True, fx=sl.get("fx", 0.5))
+        return editorial_slide(sl["photo"], title=sl.get("feed_title") or [sl["title"]], label=f"{idx:02d}",
+                               rows=sl.get("feed_rows") or ([sl["hook"]] if sl.get("hook") else []), credit=credit, page=pg, fx=sl.get("fx", 0.5))
     img = shade(cover(sl["photo"], W, H, sl.get("fx", 0.5)), top=0.45)
     d = ImageDraw.Draw(img); cx = W // 2
     WW = W if mode == "feed" else W - 240  # 릴스·스토리는 좌우 여백을 똑같이 넓혀 가운데 정렬 유지
