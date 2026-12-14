@@ -292,5 +292,50 @@
   "license": "CC0",
   "name": "Shake me Baby – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Shake_me_Baby.ogg"
+ },
+ {
+  "file": "commons/ddd_dancing.mp3",
+  "mood": [
+   "popup",
+   "food",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "D D D Dancing – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_05_-_D_D_D_Dancing.ogg"
+ },
+ {
+  "file": "commons/ultra_pigeon.mp3",
+  "mood": [
+   "info",
+   "popup"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Ultra Pigeon – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_04_-_Ultra_Pigeon.ogg"
+ },
+ {
+  "file": "commons/green_pig.mp3",
+  "mood": [
+   "food",
+   "popup"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Green Pig – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Green_Pig.ogg"
+ },
+ {
+  "file": "commons/so_what.mp3",
+  "mood": [
+   "info",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "So What – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_01_-_So_What.ogg"
  }
 ]
