@@ -1,0 +1,50 @@
+{
+ "shop": "오일제",
+ "ig": "oilje_official",
+ "permission": "2026-12-10 09:17 DM 회신 '안녕하세요 사용하셔도 됩니다. 감사합니다'",
+ "conditions": "사진 출처(@oilje_official) 표기, 게시물에 계정 태그",
+ "status": "download_blocked",
+ "note": "인스타 원본 이미지 주소(서명된 cdninstagram URL)를 브라우저 도구가 가려 내려받지 못함. 카카오맵 장소 패널도 브라우저 도구로 읽을 수 없음. 아래 게시물(가게가 직접 올린 음식·매장 사진)을 골라 둠 — 수동 저장 필요 (2026-12-14)",
+ "photos": [
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DgVCYSMTne_/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DfFOLS-Ssba/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/Ddx4or2z7AM/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DcoKuqOzHkr/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DbP2DYsTbLX/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/Dar3Ku5TuxY/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DaFzxToTNN4/"
+  },
+  {
+   "file": null,
+   "source": "@oilje_official",
+   "post": "https://www.instagram.com/p/DYuLHqETNwd/"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "shop": "짙은산",
+ "ig": "jiteunsan",
+ "permission": "2026-12-10 09:30 DM 회신 '안녕하세요~~ 넵 가능합니당'",
+ "conditions": "사진 출처(@jiteunsan) 표기, 게시물에 계정 태그",
+ "status": "download_blocked",
+ "note": "인스타 원본 이미지 주소(서명된 cdninstagram URL)를 브라우저 도구가 가려 내려받지 못함. 카카오맵 장소 패널도 브라우저 도구로 읽을 수 없음. 아래 게시물(가게가 직접 올린 음식·매장 사진)을 골라 둠 — 수동 저장 필요 (2026-12-14)",
+ "photos": [
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/Dg2EE7vEz_E/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/DguS5MzE6QH/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/Dgo5iqdB5Mb/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/Dgb5uUHk6l8/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/DgW870lE1Ky/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/DfpT7YeE15C/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/DfgXTzdk0HB/"
+  },
+  {
+   "file": null,
+   "source": "@jiteunsan",
+   "post": "https://www.instagram.com/p/DfXlMY3k0ss/"
+  }
+ ]
+}
