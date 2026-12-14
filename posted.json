@@ -549,5 +549,28 @@
   "threads_post_id": "미확인(create_image_post 중 연결 끊김)",
   "music": "commons/saint_wave.mp3",
   "note": "저녁 후기형 자리였으나 후기 대기 가게 없음(합·혜경궁·사만 및 12/14 추가 오일제·타라이·짙은산·푸시풋살룬·묵리459 모두 사진 0장, 다운로드 막힘) → 정보형 대체. 한강 눈썰매장(12/18 개장 브로슈어)은 공식 시설 페이지(12/10)에 '개장일 미확정'이고 Commons 현장 사진 없어 제외. 서울시 '서울 건축 산책'·한국민족문화대백과사전 기준. Wikimedia Commons 자료사진(Nat4Eben, 오또케, Sungslim, Sadopaul, kallerna, U2em). raw URL은 CDN 404 캐시 때문에 커밋 SHA 경로 사용. 스레드 본문 발행 중 Windsor 연결 끊김 → 중복 방지 위해 재시도 안 함, 답글 타래 미발행. permalink는 Windsor 읽기 중단(무료 플랜 계정 수 초과)으로 링크 대기"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "아침",
+  "type": "정보형",
+  "category": "생활정보",
+  "topic": "서울 미세먼지 계절관리제 5등급 차량 운행제한 (12.1~3.31·서울 전역 평일 06~21시·과태료 1일 10만 원·시영주차장 99곳 50% 할증·등급조회 1833-7435·지하철역 36곳 점검·난방 절감 에코마일리지 매월 1,000명)",
+  "folder": "posts/2026-12-15-fine-dust-season",
+  "status": "발행 완료",
+  "carousel_id": "17915599707669042",
+  "reel_id": "18014744882776417",
+  "story_id": "17923690341531134",
+  "threads_post_id": "18124171442060528",
+  "threads_reply_ids": [
+   "17870629992676259",
+   "18133013881881776",
+   "18133510927892709",
+   "18123761174047153",
+   "18139687336670034",
+   "17971815372214618"
+  ],
+  "music": "commons/hyper_staying.mp3",
+  "note": "아침 정보형. 내 손안에 서울(11/30)·서울시 환경 누리집(12/3) 기준, 등급조회 번호는 자동차배출가스 종합전산시스템(정책브리핑). Wikimedia Commons 자료사진(Hyeonyoung Lee 21, Anton Strogonoff, H. Y. Shin, LERK, InSapphoWeTrust). 팝업은 허락 사진 부족으로 보류. Commons API 429로 새 음악 추가 못함(안 쓴 곡 4곡 남음). raw URL은 커밋 SHA 경로 사용. permalink는 Windsor 읽기 중단(무료 플랜 계정 수 초과)으로 링크 대기"
  }
 ]
