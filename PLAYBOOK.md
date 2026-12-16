@@ -76,6 +76,5 @@
   - 릴스 장면은 기존 가운데 배치 그대로.
 
 ## 릴스 = 체험판 릴스(Trial Reel) — 계정 주인 지시 12/16
-- 모든 릴스는 create_video_post 에 `trial_params={"graduation_strategy":"MANUAL"}` 로 체험판으로 올린다(처음엔 팔로워가 아닌 사람에게만 노출). `share_to_feed` 는 넣지 않는다. 위의 share_to_feed=false 규칙보다 이 규칙이 우선.
-- 3일 뒤 계정 주인이 인스타 앱에서 직접 '팔로워와 공유'를 누른다(API로는 공유 불가). posted.json 에 `reel_trial: true`, `share_due: 발행일+3일` 을 기록하고, 자동 발행 보고 맨 위에 그날 공유할 릴스 목록을 알린다(`share_reminded` 기록).
-- 체험판 발행이 거부되면 일반 릴스(share_to_feed=false)로 한 번만 올리고 보고한다.
+- 모든 릴스는 create_video_post 에 `trial_params={"graduation_strategy":"SS_PERFORMANCE"}` 로 체험판으로 올린다. 처음엔 팔로워가 아닌 사람에게만 보이고, 반응이 좋으면 인스타가 자동으로 팔로워에게 공유한다. `share_to_feed` 는 넣지 않는다(위의 share_to_feed=false 규칙보다 우선).
+- posted.json 에 `reel_trial: "SS_PERFORMANCE"` 기록. 체험판 발행이 거부되면 일반 릴스(share_to_feed=false)로 한 번만 올리고 보고한다.
