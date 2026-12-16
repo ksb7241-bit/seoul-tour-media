@@ -337,5 +337,27 @@
   "license": "CC0",
   "name": "So What – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_01_-_So_What.ogg"
+ },
+ {
+  "file": "commons/falling_into_the_game.mp3",
+  "mood": [
+   "info",
+   "popup"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Falling into the game – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_05_-_Falling_into_the_game.ogg"
+ },
+ {
+  "file": "commons/lucidity.mp3",
+  "mood": [
+   "info",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Lucidity – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_03_-_Lucidity.ogg"
  }
 ]
