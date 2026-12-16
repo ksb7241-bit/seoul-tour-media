@@ -359,5 +359,60 @@
   "license": "CC0",
   "name": "Lucidity – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_03_-_Lucidity.ogg"
+ },
+ {
+  "file": "commons/ocean_ending.mp3",
+  "mood": [
+   "date",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Ocean Ending – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_01_-_Ocean_Ending.ogg"
+ },
+ {
+  "file": "commons/granular_dreams.mp3",
+  "mood": [
+   "info",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Granular Dreams – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_03_-_Granular_Dreams.ogg"
+ },
+ {
+  "file": "commons/one_time_last_time.mp3",
+  "mood": [
+   "popup",
+   "food"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "One Time Last Time – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_04_-_One_Time_Last_Time.ogg"
+ },
+ {
+  "file": "commons/through_the_water.mp3",
+  "mood": [
+   "date",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Through the water and rain – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_05_-_Through_the_water_and_rain.ogg"
+ },
+ {
+  "file": "commons/horizon_ending.mp3",
+  "mood": [
+   "info",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Horizon Ending – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_09_-_Horizon_Ending.ogg"
  }
 ]
