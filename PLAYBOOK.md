@@ -74,3 +74,8 @@
 - **캐러셀 2장부터**(본문·메뉴·정보·마지막 장)도 표지와 어울리게 `tools/feed_cover.py` 의 `editorial_slide()` 로 만든다(12/13 지시): 왼쪽 아래 배치, 민트 칩(번호 01·02… / MENU / INFO / SAVE), 굵은 제목 1~2줄(마지막 줄 민트), 그 아래 내용 줄(항목은 민트 작은 글씨·내용은 흰 글씨, 메뉴는 이름 왼쪽·가격 오른쪽 민트), 줄 사이 얇은 구분선, 왼쪽 아래 출처, 오른쪽 위 쪽수 알약. 글이 많은 장은 dark=True.
   - 후기형은 review_cards.py 가 자동 적용(kind: photo/menu/info/end). 정보형은 make_cards 에서 표지 editorial_cover, 본문 editorial_slide(label="01"…, title=[장소명], rows=[("날짜",…),("시간",…),("장소",…),("포인트",…)]) 로 만든다.
   - 릴스 장면은 기존 가운데 배치 그대로.
+
+## 릴스 = 체험판 릴스(Trial Reel) — 계정 주인 지시 12/16
+- 모든 릴스는 create_video_post 에 `trial_params={"graduation_strategy":"MANUAL"}` 로 체험판으로 올린다(처음엔 팔로워가 아닌 사람에게만 노출). `share_to_feed` 는 넣지 않는다. 위의 share_to_feed=false 규칙보다 이 규칙이 우선.
+- 3일 뒤 계정 주인이 인스타 앱에서 직접 '팔로워와 공유'를 누른다(API로는 공유 불가). posted.json 에 `reel_trial: true`, `share_due: 발행일+3일` 을 기록하고, 자동 발행 보고 맨 위에 그날 공유할 릴스 목록을 알린다(`share_reminded` 기록).
+- 체험판 발행이 거부되면 일반 릴스(share_to_feed=false)로 한 번만 올리고 보고한다.
