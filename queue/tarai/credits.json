@@ -3,48 +3,37 @@
  "ig": "tarai_cafe",
  "permission": "2026-12-11 08:33 DM 회신 '네' '관심가져주셔서 감사합니다~'",
  "conditions": "사진 출처(@tarai_cafe) 표기, 게시물에 계정 태그",
- "status": "download_blocked",
- "note": "인스타 원본 이미지 주소(서명된 cdninstagram URL)를 브라우저 도구가 가려 내려받지 못함. 카카오맵 장소 패널도 브라우저 도구로 읽을 수 없음. 아래 게시물(가게가 직접 올린 음식·매장 사진)을 골라 둠 — 수동 저장 필요 (2026-12-14)",
+ "status": "ready",
  "photos": [
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_01",
    "post": "https://www.instagram.com/p/Df3t9q8nUT1/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_02",
    "post": "https://www.instagram.com/p/De0oYlsHXUF/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_03",
    "post": "https://www.instagram.com/p/DdBHUjvkwqV/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_04",
    "post": "https://www.instagram.com/p/Db-XbsGHYbG/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_05",
    "post": "https://www.instagram.com/p/DaEbckdAdIN/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_06",
    "post": "https://www.instagram.com/p/DY3aXy0gfhC/"
   },
   {
-   "file": null,
-   "source": "@tarai_cafe",
+   "file": "raw_07",
    "post": "https://www.instagram.com/p/DYYz5rGATyl/"
-  },
-  {
-   "file": null,
-   "source": "@tarai_cafe",
-   "post": "https://www.instagram.com/p/DUuExURAd-P/"
   }
- ]
+ ],
+ "source": "가게 공식 인스타 @tarai_cafe 게시물",
+ "collected": "2026-12-16 (크롬 → 다운로드 폴더 묶음 → 클라우드, 손님 얼굴·공지/문구 이미지 제외)"
 }
