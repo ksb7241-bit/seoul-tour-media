@@ -447,5 +447,41 @@
   "license": "CC0",
   "name": "Superconnected sleep – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Superconnected_sleep.ogg"
+ },
+ {
+  "file": "commons/the_secret.mp3",
+  "mood": [
+   "date",
+   "night",
+   "info"
+  ],
+  "start": 26,
+  "license": "CC0",
+  "name": "The Secret – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_08_-_The_Secret.ogg"
+ },
+ {
+  "file": "commons/murky_sweet.mp3",
+  "mood": [
+   "cafe",
+   "popup",
+   "night"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Murky sweet sweet style – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_08_-_Murky_sweet_sweet_style.ogg"
+ },
+ {
+  "file": "commons/drunk_or_in_love.mp3",
+  "mood": [
+   "date",
+   "food",
+   "night"
+  ],
+  "start": 10,
+  "license": "CC0",
+  "name": "Am I drunk or in love – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_04_-_Am_I_drunk_or_in_love_.ogg"
  }
 ]
