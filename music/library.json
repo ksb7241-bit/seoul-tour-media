@@ -414,5 +414,38 @@
   "license": "CC0",
   "name": "Horizon Ending – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_09_-_Horizon_Ending.ogg"
+ },
+ {
+  "file": "commons/love_the_way.mp3",
+  "mood": [
+   "cafe",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "I love the way you're talking to me – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_07_-_I_love_the_way_youre_talking_to_me.ogg"
+ },
+ {
+  "file": "commons/mermaid_butterfly.mp3",
+  "mood": [
+   "popup",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Mermaid Butterfly – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Mermaid_Butterfly.ogg"
+ },
+ {
+  "file": "commons/superconnected_sleep.mp3",
+  "mood": [
+   "cafe",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Superconnected sleep – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_06_-_Superconnected_sleep.ogg"
  }
 ]
