@@ -3,7 +3,7 @@
  "ig": "pf.saloon",
  "permission": "2026-12-10 18:27 DM 회신 '네'",
  "conditions": "사진 출처(@pf.saloon) 표기, 게시물에 계정 태그",
- "status": "ready",
+ "status": "posted",
  "photos": [
   {
    "file": "raw_01",
@@ -23,5 +23,6 @@
   }
  ],
  "source": "가게 공식 인스타 @pf.saloon 게시물",
- "collected": "2026-12-16 (크롬 → 다운로드 폴더 묶음 → 클라우드, 손님 얼굴·공지/문구 이미지 제외)"
+ "collected": "2026-12-16 (크롬 → 다운로드 폴더 묶음 → 클라우드, 손님 얼굴·공지/문구 이미지 제외)",
+ "posted": "2026-12-19 저녁 posts/2026-12-19-pfsaloon"
 }
