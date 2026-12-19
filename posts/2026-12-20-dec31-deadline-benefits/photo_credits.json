@@ -1,0 +1,56 @@
+[
+ {
+  "key": "hall",
+  "title": "File:Seoul City Hall in 2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sadopaul",
+  "page": "https://commons.wikimedia.org/wiki/File:Seoul_City_Hall_in_2026.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/hall.jpg",
+  "place": "서울시청"
+ },
+ {
+  "key": "sejong",
+  "title": "File:Night view of the Sejong Center in May 2025.jpg",
+  "lic": "CC0",
+  "artist": "DtSeoul",
+  "page": "https://commons.wikimedia.org/wiki/File:Night_view_of_the_Sejong_Center_in_May_2025.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/sejong.jpg",
+  "place": "세종문화회관(공연장)"
+ },
+ {
+  "key": "gotgam",
+  "title": "File:Gotgam dying in Hahoe Village.jpg",
+  "lic": "CC0",
+  "artist": "zzangedit",
+  "page": "https://commons.wikimedia.org/wiki/File:Gotgam_dying_in_Hahoe_Village.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/gotgam.jpg",
+  "place": "안동 하회마을 곶감(지역 특산품 예시)"
+ },
+ {
+  "key": "traffic",
+  "title": "File:Sogong-dong traffic 1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:Sogong-dong_traffic_1.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/traffic.jpg",
+  "place": "서울 소공동 도로"
+ },
+ {
+  "key": "center",
+  "title": "File:Banghakjesam-dong Community Service Center 20140203 143211.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "안우석",
+  "page": "https://commons.wikimedia.org/wiki/File:Banghakjesam-dong_Community_Service_Center_20140203_143211.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/center.jpg",
+  "place": "도봉구 방학3동 주민센터"
+ },
+ {
+  "key": "plaza",
+  "title": "File:Seoul City Hall Plaza 20180518 184741.jpg",
+  "lic": "CC0",
+  "artist": "H. Y. Shin",
+  "page": "https://commons.wikimedia.org/wiki/File:Seoul_City_Hall_Plaza_20180518_184741.jpg",
+  "file": "posts/2026-12-20-dec31-deadline-benefits/src/plaza.jpg",
+  "place": "서울시청·서울광장"
+ }
+]
