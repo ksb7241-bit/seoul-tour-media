@@ -483,5 +483,41 @@
   "license": "CC0",
   "name": "Am I drunk or in love – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_04_-_Am_I_drunk_or_in_love_.ogg"
+ },
+ {
+  "file": "commons/soft_and_nothing.mp3",
+  "mood": [
+   "cafe",
+   "date",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Soft and Nothing – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_02_-_Soft_and_Nothing.ogg"
+ },
+ {
+  "file": "commons/probably_not.mp3",
+  "mood": [
+   "food",
+   "popup",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Probably Not – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_05_-_Probably_Not.ogg"
+ },
+ {
+  "file": "commons/passionate_ending.mp3",
+  "mood": [
+   "date",
+   "night",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Passionate Ending – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_08_-_Passionate_Ending.ogg"
  }
 ]
