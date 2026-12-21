@@ -1,0 +1,71 @@
+{
+ "shop": "풀몬티",
+ "ig": "fullmonty.seoul",
+ "address": "서울 강남구 논현로24길 18 1층 (뽈레·Visit Gangnam)",
+ "permission": "DM 회신(약 12/17, 12/21 확인) '네 감사합니다.' (조건 없음)",
+ "conditions": "사진 출처(@fullmonty.seoul) 표기, 게시물에 계정 태그",
+ "status": "links_only",
+ "note": "2026-12-21: 인스타 원본 이미지 URL을 브라우저에서 가져올 수 없어(쿼리스트링 차단) 다운로드 못 함. 고른 게시물 링크만 기록. 제외: 영업시간 안내 릴스(DghofQ0zzFI), Happy winter 이벤트 문구(Cz7_eRIp1LY)",
+ "photos": [
+  {
+   "file": "raw_01",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/C30jvSpPq4m/",
+   "desc": "풀몬티 플레이트(잉글리시 브렉퍼스트)"
+  },
+  {
+   "file": "raw_02",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CzrY3qMSBAL/",
+   "desc": "디너 테이블(로스트 치킨·요크셔 푸딩)"
+  },
+  {
+   "file": "raw_03",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CxWczfKyi1H/",
+   "desc": "홈메이드 그래놀라"
+  },
+  {
+   "file": "raw_04",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CxWch8ayCj0/",
+   "desc": "후무스"
+  },
+  {
+   "file": "raw_05",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CxWbM2wSXRO/",
+   "desc": "선데이 로스트 비프"
+  },
+  {
+   "file": "raw_06",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/Cw6e7s2JHqa/",
+   "desc": "샐러드 플레이트"
+  },
+  {
+   "file": "raw_07",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/Cw4AUoWpih2/",
+   "desc": "연어 플레이트"
+  },
+  {
+   "file": "raw_08",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/Cw4ANCqpDs0/",
+   "desc": "연어 토스트"
+  },
+  {
+   "file": "raw_09",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CtVG48qvh05/",
+   "desc": "선데이 로스트 비프 플레이트"
+  },
+  {
+   "file": "raw_10",
+   "source": "@fullmonty.seoul",
+   "post": "https://www.instagram.com/p/CsVY4h6ulMA/",
+   "desc": "선데이 로스트 포크"
+  }
+ ]
+}
