@@ -7,7 +7,7 @@
  "conditions": "출처(@longbeachcoffee_) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "가게 인스타그램 @longbeachcoffee_ 직접 게시 사진",
  "collected": "2026-12-21",
- "status": "ready",
+ "status": "posted",
  "note": "가게 인스타 피드에서 디저트·빵·크리스마스 포토존 사진 9장. 1·5번은 메뉴명 글자 있음. 인물 사진·홍보 문구·발송자 명단(개인정보) 이미지 제외. 시트 E열 아이디는 @longbeachcoffee 로 적혀 있으나 실제 DM 계정은 @longbeachcoffee_",
  "photos": [
   {
@@ -46,5 +46,6 @@
    "file": "raw_09",
    "post": "https://www.instagram.com/p/DgorvgUGjUh/"
   }
- ]
+ ],
+ "posted": "2026-12-21 저녁 posts/2026-12-21-longbeach"
 }
