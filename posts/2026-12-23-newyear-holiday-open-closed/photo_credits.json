@@ -1,0 +1,65 @@
+[
+ {
+  "key": "nmk_int",
+  "title": "File:Interior of the National Museum of Korea.jpg",
+  "artist": "Christophe95",
+  "lic": "CC BY-SA 4.0",
+  "place": "국립중앙박물관",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Museum_of_Korea.jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/nmk_int.jpg"
+ },
+ {
+  "key": "nmk_ext",
+  "title": "File:National Museum of Korea, Seoul (1) (41131659881).jpg",
+  "artist": "Richard Mortel",
+  "lic": "CC BY 2.0",
+  "place": "국립중앙박물관",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea,_Seoul_(1)_(41131659881).jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/nmk_ext.jpg"
+ },
+ {
+  "key": "pal",
+  "title": "File:National Palace Museum of Korea - 55379307366.jpg",
+  "artist": "xiquinhosilva",
+  "lic": "CC BY 4.0",
+  "place": "국립고궁박물관 어차",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Palace_Museum_of_Korea_-_55379307366.jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/pal.jpg"
+ },
+ {
+  "key": "his",
+  "title": "File:Miniature of Seoul city at the Seoul Museum of History.jpg",
+  "artist": "EllalineSeoul",
+  "lic": "CC0",
+  "place": "서울역사박물관 도시모형",
+  "page": "https://commons.wikimedia.org/wiki/File:Miniature_of_Seoul_city_at_the_Seoul_Museum_of_History.jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/his.jpg"
+ },
+ {
+  "key": "gbg26",
+  "title": "File:KOCIS Korea Snowfall in Gyeongbokgung 26 (11318869776).jpg",
+  "artist": "Korea.net (Jeon Han)",
+  "lic": "CC BY-SA 2.0",
+  "place": "경복궁 설경",
+  "page": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Snowfall_in_Gyeongbokgung_26_(11318869776).jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/gbg26.jpg"
+ },
+ {
+  "key": "rink1",
+  "title": "File:Seoul Plaza IceSatingRink 20150106 01 (16218310495).jpg",
+  "artist": "Korea.net",
+  "lic": "CC BY-SA 2.0",
+  "place": "서울광장 스케이트장 이전 시즌",
+  "page": "https://commons.wikimedia.org/wiki/File:Seoul_Plaza_IceSatingRink_20150106_01_(16218310495).jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/rink1.jpg"
+ },
+ {
+  "key": "gbg16",
+  "title": "File:KOCIS Korea Snowfall in Gyeongbokgung 16 (11318886254).jpg",
+  "artist": "Korea.net (Jeon Han)",
+  "lic": "CC BY-SA 2.0",
+  "place": "경복궁 설경",
+  "page": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Snowfall_in_Gyeongbokgung_16_(11318886254).jpg",
+  "file": "posts/2026-12-23-newyear-holiday-open-closed/src/gbg16.jpg"
+ }
+]
