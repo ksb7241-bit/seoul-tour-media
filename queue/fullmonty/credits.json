@@ -7,7 +7,7 @@
  "conditions": "출처(@fullmonty.seoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "가게 인스타그램 @fullmonty.seoul 직접 게시 사진",
  "collected": "2026-12-21",
- "status": "ready",
+ "status": "posted",
  "note": "가게 인스타 피드에서 음식·테이블 사진 선별(손·잔만 보임, 얼굴 없음). 메뉴명 문구 그래픽 3장·중복 1장 제외 / 같은 시각 다른 실행이 links_only 로 기록했던 후보 게시물 링크는 earlier_link_candidates 에 보존",
  "photos": [
   {
@@ -78,5 +78,6 @@
   "https://www.instagram.com/p/Cw4ANCqpDs0/",
   "https://www.instagram.com/p/CtVG48qvh05/",
   "https://www.instagram.com/p/CsVY4h6ulMA/"
- ]
+ ],
+ "posted": "2026-12-22 점심 posts/2026-12-22-fullmonty"
 }
