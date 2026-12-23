@@ -1217,6 +1217,7 @@
   ],
   "music": "commons/youre_no_good.mp3",
   "reel_trial": "SS_PERFORMANCE",
-  "note": "저녁 후기형 자리였으나 후기 대기 가게 없음(허락 가게 모두 게시 완료) → 정보형 대체. 캐러셀 캡션이 잘못 들어감(도구 입력 실수로 'sha256:PLACEHOLDER') → 계정 주인이 앱에서 caption.txt 내용으로 수정 필요. Windsor 읽기 일시정지(무료 플랜 계정 수 초과)로 permalink 확인 못함. Commons API 429로 새 음악 추가 못함 → 안 쓴 곡 0곡(새 음악 부족). 사진: lumoplank CC0 DDP 자료사진 2장(이전 게시물에서 라이선스 확인된 파일)."
+  "note": "저녁 후기형 자리였으나 후기 대기 가게 없음(허락 가게 모두 게시 완료) → 정보형 대체. 캐러셀 캡션이 잘못 들어감(도구 입력 실수로 'sha256:PLACEHOLDER') → 계정 주인이 앱에서 caption.txt 내용으로 수정 필요. Windsor 읽기 일시정지(무료 플랜 계정 수 초과)로 permalink 확인 못함. Commons API 429로 새 음악 추가 못함 → 안 쓴 곡 0곡(새 음악 부족). 사진: lumoplank CC0 DDP 자료사진 2장(이전 게시물에서 라이선스 확인된 파일). / 12/24 계정 주인 지시: 하루 뒤 일반 릴스로 재업로드 대상(이 릴스는 SS_PERFORMANCE로 올라가 있어 인스타 자동 공유와 겹칠 수 있음).",
+  "reel_published_at": "2026-12-23T19:24:00+09:00"
  }
 ]
