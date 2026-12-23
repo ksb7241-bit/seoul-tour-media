@@ -519,5 +519,29 @@
   "license": "CC0",
   "name": "Passionate Ending – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_08_-_Passionate_Ending.ogg"
+ },
+ {
+  "file": "commons/interview_in_a_pub.mp3",
+  "mood": [
+   "cafe",
+   "date",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Interview in a pub – Komiku",
+  "page": "https://commons.wikimedia.org/wiki/File:Komiku_-_03_-_Interview_in_a_pub.ogg"
+ },
+ {
+  "file": "commons/youre_no_good.mp3",
+  "mood": [
+   "date",
+   "night",
+   "food"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "You're no good but I love you – Soft and Furious",
+  "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_02_-_Youre_no_good_but_I_love_you.ogg"
  }
 ]
