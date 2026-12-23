@@ -1195,5 +1195,28 @@
   "music": "commons/interview_in_a_pub.mp3",
   "reel_trial": "SS_PERFORMANCE",
   "note": "점심 후기형 자리였으나 후기 대기 가게 없음(허락 가게 모두 게시 완료) → 정보형 대체. Commons API 429라 위키 HTML 파일 페이지로 라이선스 확인·thumb.php로 받음. 안 쓴 곡 0곡이라 새 CC0 2곡 추가(Komiku 'Interview in a pub', Soft and Furious 'You're no good but I love you'), 나머지 4곡은 429로 못 받음. Windsor 읽기 중단(무료 플랜 계정 수 초과)으로 permalink 대기"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "저녁",
+  "type": "정보형",
+  "category": "놀거리",
+  "topic": "크리스마스 밤엔 DDP가 빛난다 서울라이트DDP 2026 겨울 (12.17~31·매일 18~22시·금토·12.24~25 23시까지·DDP 전면 222m 외벽·어울림광장·관람료 무료·K-아이코닉 라이트·해치 Seoulful Winter·카카오프렌즈 FRIENDS UNIVERSE·모스그래픽 Open the Box·오요우·성립·12.24~25 라춘복즈 퍼포먼스·12.31 23:00~01:00 2027 First Light 나이비스 DJ쇼·장기하·힙노시스테라피·자정 불꽃쇼·포토존·2만 원 영수증 기념품·한파쉼터)",
+  "folder": "posts/2026-12-23-seoul-light-ddp",
+  "ig_carousel_id": "18121129658030174",
+  "ig_reel_id": "18362662405173571",
+  "ig_story_id": "18065889053551572",
+  "threads_post_id": "17922641172550891",
+  "threads_reply_ids": [
+   "18381938191210441",
+   "18125768611991825",
+   "17925297018527961",
+   "17941427595408105",
+   "18146323123713171",
+   "18476516185189705"
+  ],
+  "music": "commons/youre_no_good.mp3",
+  "reel_trial": "SS_PERFORMANCE",
+  "note": "저녁 후기형 자리였으나 후기 대기 가게 없음(허락 가게 모두 게시 완료) → 정보형 대체. 캐러셀 캡션이 잘못 들어감(도구 입력 실수로 'sha256:PLACEHOLDER') → 계정 주인이 앱에서 caption.txt 내용으로 수정 필요. Windsor 읽기 일시정지(무료 플랜 계정 수 초과)로 permalink 확인 못함. Commons API 429로 새 음악 추가 못함 → 안 쓴 곡 0곡(새 음악 부족). 사진: lumoplank CC0 DDP 자료사진 2장(이전 게시물에서 라이선스 확인된 파일)."
  }
 ]
