@@ -1173,5 +1173,27 @@
   "music": "commons/mermaid_butterfly.mp3",
   "reel_trial": "SS_PERFORMANCE",
   "note": "아침 정보형(생활정보). Commons API 429·검색 busy → 이전 게시물에서 라이선스 확인된 파일명을 thumb.php로 받음. 마지막 안 쓴 곡 사용, 새 음악 추가 못함(안 쓴 곡 0곡). Windsor 읽기 중단(무료 플랜 계정 수 초과)으로 permalink 대기"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "점심",
+  "type": "정보형",
+  "category": "놀거리",
+  "topic": "밖은 영하, 안은 초록 정글 서울·경기 겨울 온실 4 (서울식물원 마곡동로 161·마곡나루역 연결·겨울 10~17시·월 휴관·온실 성인 5,000원·'겨울과 식물사이' ~1.31·씨앗도서관 기획전 무료 ~2.28·창경궁 대온실 1909년·09~21시 입장 20시·12~1월 대온실 내부 18시부터 비개방·성인 1,000원·매주 수요일 무료·수원 일월수목원 일월로 61·09:30~17:30·성인 4,000원·수원시민 2,000원·오산 물향기수목원 청학로 211·11~2월 09~17시·입장 무료·월·1/1·설날 휴원)",
+  "folder": "posts/2026-12-23-winter-greenhouse-4",
+  "ig_carousel_id": "18003311757049457",
+  "ig_reel_id": "18478913185138853",
+  "ig_story_id": "18130353821289098",
+  "threads_post_id": "18291724357291147",
+  "threads_reply_ids": [
+   "18136372699829683",
+   "18100384952161420",
+   "18668415772010292",
+   "17951653944365164",
+   "18662319928022665"
+  ],
+  "music": "commons/interview_in_a_pub.mp3",
+  "reel_trial": "SS_PERFORMANCE",
+  "note": "점심 후기형 자리였으나 후기 대기 가게 없음(허락 가게 모두 게시 완료) → 정보형 대체. Commons API 429라 위키 HTML 파일 페이지로 라이선스 확인·thumb.php로 받음. 안 쓴 곡 0곡이라 새 CC0 2곡 추가(Komiku 'Interview in a pub', Soft and Furious 'You're no good but I love you'), 나머지 4곡은 429로 못 받음. Windsor 읽기 중단(무료 플랜 계정 수 초과)으로 permalink 대기"
  }
 ]
