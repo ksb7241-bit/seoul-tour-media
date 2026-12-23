@@ -543,5 +543,44 @@
   "license": "CC0",
   "name": "You're no good but I love you – Soft and Furious",
   "page": "https://commons.wikimedia.org/wiki/File:Soft_and_Furious_-_02_-_Youre_no_good_but_I_love_you.ogg"
+ },
+ {
+  "file": "commons/master_of_the_feast.mp3",
+  "mood": [
+   "festival",
+   "night",
+   "celebration"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Master of the Feast – Kevin MacLeod",
+  "credit": "Master of the Feast – Kevin MacLeod (incompetech.com), CC BY 3.0 (편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Master_of_the_Feast.ogg"
+ },
+ {
+  "file": "commons/early_riser.mp3",
+  "mood": [
+   "info",
+   "morning",
+   "cafe"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Early Riser – Kevin MacLeod",
+  "credit": "Early Riser – Kevin MacLeod (incompetech.com), CC BY 3.0 (편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Early_Riser.ogg"
+ },
+ {
+  "file": "commons/groovy_baby.mp3",
+  "mood": [
+   "popup",
+   "food",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0 US",
+  "name": "Groovy Baby – Jason Shaw",
+  "credit": "Groovy Baby – Jason Shaw (audionautix.com), CC BY 3.0 US (편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:Jason_Shaw_-_Groovy_Baby.ogg"
  }
 ]
