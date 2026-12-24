@@ -582,5 +582,31 @@
   "name": "Groovy Baby – Jason Shaw",
   "credit": "Groovy Baby – Jason Shaw (audionautix.com), CC BY 3.0 US (편집)",
   "page": "https://commons.wikimedia.org/wiki/File:Jason_Shaw_-_Groovy_Baby.ogg"
+ },
+ {
+  "file": "commons/boxcat_rhythm.mp3",
+  "mood": [
+   "popup",
+   "food",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Rhythm – BoxCat Games",
+  "credit": "Rhythm – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_21_-_Rhythm.ogg"
+ },
+ {
+  "file": "commons/boxcat_inspiration.mp3",
+  "mood": [
+   "info",
+   "cafe",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Inspiration – BoxCat Games",
+  "credit": "Inspiration – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_07_-_Inspiration.ogg"
  }
 ]
