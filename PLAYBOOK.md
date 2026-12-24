@@ -78,6 +78,7 @@
 ## 릴스 = 일반 릴스 — 계정 주인 지시 12/25 (12/16 체험판 규칙 폐지)
 - 릴스는 체험판(trial_params)을 쓰지 않고 일반 릴스로 올린다. create_video_post 에 trial_params 를 넣지 않고, 위 규칙대로 share_to_feed=false(릴스 탭에만).
 - posted.json 에 `reel_trial: false` 기록. 시트 메모에 체험판 문구를 쓰지 않는다.
+- 이미 체험판으로 올린 릴스 정리(12/24 규칙의 남은 일): posted.json 에서 `reel_trial` 이 "MANUAL" 이고 `reel_share_id` 가 없는 항목(12/24 점심·저녁, 12/25 아침)은 발행 후 23시간이 지나면 매 실행 시작 때 한 번만 일반 릴스로 다시 올린다. 그 폴더의 reel.mp4·cover.jpg·caption_reel.txt 를 그대로 써서 create_video_post(share_to_feed=false, trial_params 없음). 행사가 끝났으면 `reel_share_id: "skip (행사 종료)"`. 올리면 바로 `reel_share_id`·`reel_shared_at` 기록 후 push, 시트 '업로드 기록' 그 줄 K 끝에 " → M/D 일반 릴스 공유(media id …)". 실패하면 note 에 적고 다음 실행에서 한 번만 재시도. 새 릴스에는 이 재업로드를 하지 않는다.
 
 ## 발행 횟수 — 계정 주인 지시 12/25
 - 하루 2회: 아침 07:47 = 정보형, 저녁 18:47 = 후기형(후기 가게 없으면 정보형). 점심 발행은 하지 않는다.
