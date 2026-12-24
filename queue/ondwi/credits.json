@@ -1,0 +1,46 @@
+{
+ "shop": "온뒤",
+ "ig": "ondwi_seoul",
+ "address_kakao": "서울 마포구 연남로3길 13 1층 102호 (카카오맵)",
+ "permission": "2026-12-21(월) 14:19 DM 회신 '넵 사용하셔도 됩니다!' / 12/24 감사 DM 보냄",
+ "kakao": "place.map.kakao.com/740719848",
+ "conditions": "출처(@ondwi_seoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @ondwi_seoul 직접 게시 사진",
+ "collected": "2026-12-24",
+ "status": "ready",
+ "note": "가게 인스타 파블로바·구움과자·매장 사진 8장(14번 손+카메라, 15번 매장 강아지). 안내 문구 이미지·아이 얼굴 사진·협찬 게시물 제외",
+ "photos": [
+  {
+   "file": "raw_01",
+   "post": "https://www.instagram.com/p/Df3iRqIn1Bo/"
+  },
+  {
+   "file": "raw_02",
+   "post": "https://www.instagram.com/p/DfV6KkkHxUw/"
+  },
+  {
+   "file": "raw_03",
+   "post": "https://www.instagram.com/p/De_RMWbH1wZ/"
+  },
+  {
+   "file": "raw_04",
+   "post": "https://www.instagram.com/p/Dev_C_yn7ih/"
+  },
+  {
+   "file": "raw_05",
+   "post": "https://www.instagram.com/p/Ddx9C7NE8mq/"
+  },
+  {
+   "file": "raw_06",
+   "post": "https://www.instagram.com/p/DcnPG8fExR5/"
+  },
+  {
+   "file": "raw_07",
+   "post": "https://www.instagram.com/p/Dce-6orE9xP/"
+  },
+  {
+   "file": "raw_08",
+   "post": "https://www.instagram.com/p/DcBXFoYEyr6/"
+  }
+ ]
+}

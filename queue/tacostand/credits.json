@@ -1,0 +1,34 @@
+{
+ "shop": "타코스탠드",
+ "ig": "tacostandkr",
+ "address_kakao": "서울 용산구 신흥로 34 1층 (카카오맵)",
+ "permission": "2026-12-22(화) 00:31 DM 회신 '네' '소개 잘 해주세요~' / 12/24 감사 DM 보냄",
+ "kakao": "place.map.kakao.com/1312716777 (매장주제공 사진 5장 있음 — 카카오맵 새 화면에서 사진 주소를 못 읽어 못 받음)",
+ "conditions": "출처(@tacostandkr) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @tacostandkr 직접 게시 사진",
+ "collected": "2026-12-24",
+ "status": "ready",
+ "note": "가게 인스타 고정 게시물 타코 사진 4장(가게 로고 워터마크 있음) + 매장 내부 1장(먼 거리 직원 2명). 최근 피드는 대부분 인물·행사 사진이라 제외",
+ "photos": [
+  {
+   "file": "raw_01",
+   "post": "https://www.instagram.com/p/CzVyHnfJe3T/"
+  },
+  {
+   "file": "raw_02",
+   "post": "https://www.instagram.com/p/CzVyHnfJe3T/"
+  },
+  {
+   "file": "raw_03",
+   "post": "https://www.instagram.com/p/Csaz6hGuDPr/"
+  },
+  {
+   "file": "raw_04",
+   "post": "https://www.instagram.com/p/CzYHWswuIej/"
+  },
+  {
+   "file": "raw_05",
+   "post": "https://www.instagram.com/p/DapQyF1EvZv/"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "shop": "루리커피",
+ "ig": "ruliweb.coffee",
+ "address_kakao": "서울 중구 퇴계로20길 31 1층 (카카오맵)",
+ "permission": "2026-12-21(월) 13:24 DM 회신 '네 사진 이용해도 괜찮습니다' / 12/24 감사 DM 보냄",
+ "kakao": "place.map.kakao.com/1017077495",
+ "conditions": "출처(@ruliweb.coffee) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @ruliweb.coffee 직접 게시 사진",
+ "collected": "2026-12-24",
+ "status": "ready",
+ "note": "가게 인스타 커피·추출·매장 사진 6장(손만 보임). 옥션·수상 그래픽, 방송 캡처, 가챠 홍보, 브랜드 로고 티셔츠 사진 제외",
+ "photos": [
+  {
+   "file": "raw_01",
+   "post": "https://www.instagram.com/p/DhMsBsqk_-U/"
+  },
+  {
+   "file": "raw_02",
+   "post": "https://www.instagram.com/p/DhMrZzuE0k-/"
+  },
+  {
+   "file": "raw_03",
+   "post": "https://www.instagram.com/p/DhMsPHsk1dB/"
+  },
+  {
+   "file": "raw_04",
+   "post": "https://www.instagram.com/p/DeYhRtlJJzv/"
+  },
+  {
+   "file": "raw_05",
+   "post": "https://www.instagram.com/p/DVlN7v2CQPy/"
+  },
+  {
+   "file": "raw_06",
+   "post": "https://www.instagram.com/p/DUXl7TEibPG/"
+  }
+ ]
+}
