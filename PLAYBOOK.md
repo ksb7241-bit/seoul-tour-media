@@ -75,12 +75,9 @@
   - 후기형은 review_cards.py 가 자동 적용(kind: photo/menu/info/end). 정보형은 make_cards 에서 표지 editorial_cover, 본문 editorial_slide(label="01"…, title=[장소명], rows=[("날짜",…),("시간",…),("장소",…),("포인트",…)]) 로 만든다.
   - 릴스 장면은 기존 가운데 배치 그대로.
 
-## 릴스 = 체험판 릴스(Trial Reel) → 하루 뒤 일반 릴스로 공유 — 계정 주인 지시 12/24 (12/16 지시·실행 프롬프트의 SS_PERFORMANCE 규칙보다 우선)
-- 새 릴스는 create_video_post 에 `trial_params={"graduation_strategy":"MANUAL"}` 로 체험판(파일럿)으로 올린다. 처음엔 팔로워가 아닌 사람에게만 보인다. `share_to_feed` 는 넣지 않는다. (SS_PERFORMANCE 는 쓰지 않는다: 자동 공유되면 아래 재업로드와 겹친다.)
-- 인스타 API에는 체험판을 팔로워에게 공유하는 기능이 없으므로, **발행 후 하루 뒤 같은 영상을 일반 릴스로 한 번 더 올려 팔로워에게 공유한다**(계정 주인 선택 12/24).
-  - 매 실행 시작 때(중복 방지 확인 직후, 이번 시간대 발행 여부와 관계없이) posted.json 에서 `reel_trial` 이 있고 `reel_share_id` 가 없으며 `reel_published_at`(없으면 date+시간대 발행 시각) 으로부터 **23시간 이상** 지난 항목을 찾는다. 대상: 2026-12-23 저녁(서울라이트DDP) 릴스부터.
-  - 각 항목마다 그 폴더의 reel.mp4·cover.jpg·caption_reel.txt 를 그대로 써서 create_video_post(video_url, cover_url, caption, share_to_feed=false, trial_params 없음)로 한 번만 올린다. 이미지·문구를 다시 만들지 않는다. 행사가 이미 끝났으면 올리지 않고 `reel_share_id: "skip (행사 종료)"` 로 적는다.
-  - 올리면 바로 posted.json 에 `reel_share_id`, `reel_shared_at`(KST ISO) 를 적고 push 한다(중복 방지). 실패하면 원인을 note 에 적고 다음 실행에서 한 번만 다시 시도한다.
-  - 시트 '업로드 기록' 의 그 게시물 줄 K(메모) 끝에 " → M/D 일반 릴스 공유(media id …)" 를 덧붙인다(기존 메모는 지우지 않는다).
-- posted.json 에 `reel_trial: "MANUAL"`, `reel_published_at` 기록. 시트 메모는 "체험판(하루 뒤 일반 릴스로 공유)". 체험판 발행이 거부되면 일반 릴스(share_to_feed=false)로 한 번만 올리고 보고한다(이때는 하루 뒤 재업로드 안 함, `reel_share_id: "n/a (일반 릴스)"`).
-- 실행 보고에 그 실행에서 하루 뒤 공유한 릴스(주제·media id)를 적는다.
+## 릴스 = 일반 릴스 — 계정 주인 지시 12/25 (12/16 체험판 규칙 폐지)
+- 릴스는 체험판(trial_params)을 쓰지 않고 일반 릴스로 올린다. create_video_post 에 trial_params 를 넣지 않고, 위 규칙대로 share_to_feed=false(릴스 탭에만).
+- posted.json 에 `reel_trial: false` 기록. 시트 메모에 체험판 문구를 쓰지 않는다.
+
+## 발행 횟수 — 계정 주인 지시 12/25
+- 하루 2회: 아침 07:47 = 정보형, 저녁 18:47 = 후기형(후기 가게 없으면 정보형). 점심 발행은 하지 않는다.
