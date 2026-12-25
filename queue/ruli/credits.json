@@ -7,7 +7,7 @@
  "conditions": "출처(@ruliweb.coffee) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "가게 인스타그램 @ruliweb.coffee 직접 게시 사진",
  "collected": "2026-12-24",
- "status": "ready",
+ "status": "posted",
  "note": "가게 인스타 커피·추출·매장 사진 6장(손만 보임). 옥션·수상 그래픽, 방송 캡처, 가챠 홍보, 브랜드 로고 티셔츠 사진 제외",
  "photos": [
   {
@@ -34,5 +34,6 @@
    "file": "raw_06",
    "post": "https://www.instagram.com/p/DUXl7TEibPG/"
   }
- ]
+ ],
+ "posted": "2026-12-25 저녁 posts/2026-12-25-ruli"
 }
