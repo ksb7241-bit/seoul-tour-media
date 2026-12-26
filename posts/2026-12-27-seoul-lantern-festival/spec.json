@@ -1,0 +1,31 @@
+{
+ "prepared": true,
+ "prepared_note": "계정 주인 지시(12/26): 컴퓨터가 켜져 있을 때 캡컷으로 상업용 음악(30%)·애덤 나레이션(70%)을 넣어 미리 만든 완성 게시물. 새로 만들지 말고 이 폴더 파일을 그대로 발행한다. 릴스 영상에 음악·목소리가 이미 들어 있으니 음악을 다시 넣지 않는다.",
+ "publish_date": "2026-12-27",
+ "slot": "아침",
+ "type": "정보형",
+ "category": "놀거리",
+ "topic": "2026 서울빛초롱축제 청계천 1.2km (12.11~1.31·18~23시·무료·구역별 볼거리·주말 진입로 4곳)",
+ "store_tag": null,
+ "user_tags": [],
+ "files": {
+  "carousel": [
+   "feed/01.jpg",
+   "feed/02.jpg",
+   "feed/03.jpg",
+   "feed/04.jpg",
+   "feed/05.jpg",
+   "feed/06.jpg"
+  ],
+  "carousel_caption": "caption.txt",
+  "reel": "reel.mp4",
+  "reel_caption": "reel_caption.txt",
+  "reel_cover": "cover.jpg",
+  "story": "story.jpg",
+  "threads": "threads.json"
+ },
+ "music": "Ambient-style emotional piano – MoppySound (CapCut 상업용 음원)",
+ "music_note": "캡컷 '상업적' 필터 음원, 표기 불필요. 릴스 영상에 이미 들어 있음(음악 -10.5dB≈30%, 나레이션 -3.1dB≈70%)",
+ "narration": "narration.txt (캡컷 텍스트 음성 변환 '애덤')",
+ "reel_trial": false
+}

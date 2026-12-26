@@ -1,0 +1,39 @@
+{
+ "prepared": true,
+ "prepared_note": "계정 주인 지시(12/26): 컴퓨터가 켜져 있을 때 캡컷으로 상업용 음악(30%)·애덤 나레이션(70%)을 넣어 미리 만든 완성 게시물. 새로 만들지 말고 이 폴더 파일을 그대로 발행한다. 릴스 영상에 음악·목소리가 이미 들어 있으니 음악을 다시 넣지 않는다.",
+ "publish_date": "2026-12-27",
+ "slot": "저녁",
+ "type": "후기형",
+ "category": "맛집 후기",
+ "topic": "한식공간 소반 (중구 마른내로 13 2층·조희숙·이민재 셰프 1인 반상·대삼치구이 반상 17,000원)",
+ "store_tag": "hansikgonggan.soban",
+ "user_tags": [
+  {
+   "username": "hansikgonggan.soban",
+   "x": 0.5,
+   "y": 0.9
+  }
+ ],
+ "files": {
+  "carousel": [
+   "feed/01.jpg",
+   "feed/02.jpg",
+   "feed/03.jpg",
+   "feed/04.jpg",
+   "feed/05.jpg",
+   "feed/06.jpg",
+   "feed/07.jpg"
+  ],
+  "carousel_caption": "caption.txt",
+  "reel": "reel.mp4",
+  "reel_caption": "reel_caption.txt",
+  "reel_cover": "cover.jpg",
+  "story": "story.jpg",
+  "threads": "threads.json"
+ },
+ "music": "coffee time – nanaacom (CapCut 상업용 음원)",
+ "music_note": "캡컷 '상업적' 필터 음원, 표기 불필요. 릴스 영상에 이미 들어 있음(음악 -10.5dB≈30%, 나레이션 -3.1dB≈70%)",
+ "narration": "narration.txt (캡컷 텍스트 음성 변환 '애덤')",
+ "reel_trial": false,
+ "queue": "queue/soban"
+}

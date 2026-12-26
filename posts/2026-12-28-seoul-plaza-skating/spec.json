@@ -1,0 +1,31 @@
+{
+ "prepared": true,
+ "prepared_note": "계정 주인 지시(12/26): 컴퓨터가 켜져 있을 때 캡컷으로 상업용 음악(30%)·애덤 나레이션(70%)을 넣어 미리 만든 완성 게시물. 새로 만들지 말고 이 폴더 파일을 그대로 발행한다. 릴스 영상에 음악·목소리가 이미 들어 있으니 음악을 다시 넣지 않는다.",
+ "publish_date": "2026-12-28",
+ "slot": "아침",
+ "type": "정보형",
+ "category": "놀거리",
+ "topic": "서울광장 스케이트장 서울 온 아이스 (12.18~2.9·1시간 1,000원·예매 매주 월 10시·12/31 01시까지)",
+ "store_tag": null,
+ "user_tags": [],
+ "files": {
+  "carousel": [
+   "feed/01.jpg",
+   "feed/02.jpg",
+   "feed/03.jpg",
+   "feed/04.jpg",
+   "feed/05.jpg",
+   "feed/06.jpg"
+  ],
+  "carousel_caption": "caption.txt",
+  "reel": "reel.mp4",
+  "reel_caption": "reel_caption.txt",
+  "reel_cover": "cover.jpg",
+  "story": "story.jpg",
+  "threads": "threads.json"
+ },
+ "music": "Let's Go! – FASSounds (CapCut 상업용 음원)",
+ "music_note": "캡컷 '상업적' 필터 음원, 표기 불필요. 릴스 영상에 이미 들어 있음(음악 -10.5dB≈30%, 나레이션 -3.1dB≈70%)",
+ "narration": "narration.txt (캡컷 텍스트 음성 변환 '애덤')",
+ "reel_trial": false
+}

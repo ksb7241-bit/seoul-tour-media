@@ -40,6 +40,8 @@
 ## 예약 게시물(계정 주인이 직접 준비한 게시물)
 - `scheduled/<YYYY-MM-DD>-<아침|점심|저녁>.json` 이 오늘·이번 시간대에 있으면 새 주제를 만들지 않는다. 그 파일의 folder 안 spec.json 이 가리키는 완성 파일(feed/, caption.txt, reel.mp4, reel_caption.txt, cover.jpg, story.jpg, threads.json)을 그대로 발행한다. 이미지·영상·문구를 다시 만들거나 고치지 않는다(링크가 깨졌거나 사실이 지난 경우만 보고).
 - 이때는 후기 대기열·허락 사진 규칙 대신 spec.json 의 출처 표기를 따른다. 발행 순서·posted.json 기록·시트 기록·중복 방지는 평소와 같다.
+- 미리 만든 게시물(계정 주인 지시 12/26): 컴퓨터가 켜져 있을 때 캡컷으로 상업용 음악(약 30%)과 '애덤' 나레이션(약 70%)을 넣어 만든 릴스가 spec.json 의 reel 에 들어 있다. 음악을 다시 입히거나 영상을 바꾸지 않는다. 릴스는 일반 릴스(share_to_feed=false), 후기형이면 spec 의 store_tag 를 캡션 태그·user_tags 로 쓴다. 발행 직전 행사 기간·영업 정보가 지나지 않았는지만 웹검색으로 확인하고, 지났으면 발행하지 말고 보고한다. posted.json 의 music 에는 spec.json 의 music 값을 적는다.
+- queue/<가게>/credits.json 의 status 가 'scheduled' 인 가게는 이미 예약 게시물로 잡혀 있으니 평소 후기형 선택에서 빼고, 그 예약 게시물을 발행한 실행이 status 를 'posted' 로 바꾼다.
 
 ## 실행 순서
 1. posted.json 확인 → 오늘 주제 선정(시의성 우선) → 웹검색으로 사실 확인
