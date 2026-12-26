@@ -7,7 +7,7 @@
  "conditions": "출처(@ondwi_seoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "가게 인스타그램 @ondwi_seoul 직접 게시 사진",
  "collected": "2026-12-24",
- "status": "ready",
+ "status": "posted",
  "note": "가게 인스타 파블로바·구움과자·매장 사진 8장(14번 손+카메라, 15번 매장 강아지). 안내 문구 이미지·아이 얼굴 사진·협찬 게시물 제외",
  "photos": [
   {
@@ -42,5 +42,6 @@
    "file": "raw_08",
    "post": "https://www.instagram.com/p/DcBXFoYEyr6/"
   }
- ]
+ ],
+ "posted": "2026-12-26 저녁 posts/2026-12-26-ondwi"
 }
