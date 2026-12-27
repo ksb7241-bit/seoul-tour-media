@@ -1,0 +1,88 @@
+{
+ "shop": "플롯",
+ "ig": "p.lot_seoul",
+ "address_kakao": "서울 중구 다산로46길 17 두산위브더제니스 1층 107~108호",
+ "permission": "2026-12-27 15:26 DM 회신 '네', 조건 없음",
+ "conditions": "사진 출처(@p.lot_seoul)·가게명 '플롯' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/1096569348)",
+ "collected": "2026-12-27",
+ "status": "ready",
+ "note": "1번 로고, 2·7·8·15번 음식, 3번 라떼(손만 보임), 4~6·9·10번 매장, 11~14번 칵테일·하이볼. 카카오 매장주 사진 21장 중 앞 15장",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/6A4AB008A93D4BC0AB9644637BBFA8F6"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/B61A8B73C3E84BF8A1A54A1364014333"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/A9B6063D36E344B1928C72DCC4603BE6"
+  },
+  {
+   "file": "raw_04.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/99991B5E823A4EC8924C3ABAC53C9599"
+  },
+  {
+   "file": "raw_05.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/DA800B1746B744E2930B6B016D19D8EB"
+  },
+  {
+   "file": "raw_06.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/0C186E3B90D04449A4CA3B35BFC28B78"
+  },
+  {
+   "file": "raw_07.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/9E4FDAD70B414C0F82A7EFABFCF569C8"
+  },
+  {
+   "file": "raw_08.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/4DC217603E494B088C63A0A9BEC5D431"
+  },
+  {
+   "file": "raw_09.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/E2306904D3E8437D82E5AFCA0175C6AB"
+  },
+  {
+   "file": "raw_10.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/C31A7E46E7654E1195C327D2A2694574"
+  },
+  {
+   "file": "raw_11.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/C0103F9697AB4B77926A80929AA168F8"
+  },
+  {
+   "file": "raw_12.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/ACCDBDCDB0CC4025B63A5CEAD71CDC5E"
+  },
+  {
+   "file": "raw_13.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/588D8939C64D4166BC1581F6ECE9C174"
+  },
+  {
+   "file": "raw_14.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/5AD6AB8C0C674A24AF955253B9C34BCB"
+  },
+  {
+   "file": "raw_15.jpg",
+   "source": "@p.lot_seoul",
+   "url": "https://t1.kakaocdn.net/mystore/BCD97AC96F434433875DE1E816607217"
+  }
+ ]
+}

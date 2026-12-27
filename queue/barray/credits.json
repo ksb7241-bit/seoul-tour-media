@@ -1,13 +1,41 @@
 {
  "shop": "바레이",
  "ig": "barrayseoul",
+ "address_kakao": "서울 종로구 종로7길 29-19 1층",
  "permission": "DM 회신 '네 그래주시면 감사하죠ㅎㅎ 잘부탁드립니다~'(12/27 13:19), 조건 없음",
- "conditions": "출처(@barrayseoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
- "source": "가게 인스타그램 @barrayseoul 직접 게시 사진",
+ "conditions": "사진 출처(@barrayseoul)·가게명 '바레이' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/258344708)",
  "collected": "2026-12-27",
- "status": "links_only",
- "note": "인스타 원본 이미지 URL을 브라우저에서 꺼낼 수 없어(쿼리 문자열 차단) 사진 0장, 카카오맵 매장주 사진도 새 화면에서 못 받음 — 수동 저장 필요",
+ "status": "ready",
+ "note": "1·3번 매장 내부, 2번 입구, 4번 위스키 진열장, 5번 트리 장식. 이전 links_only 기록(인스타 게시물 10개)은 previous_links 에 보관",
  "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@barrayseoul",
+   "url": "https://t1.kakaocdn.net/mystore/EE3F4617F946431684527469F93D56EF"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@barrayseoul",
+   "url": "https://t1.kakaocdn.net/mystore/FA5FB4EACC5A4579AF76B872E7CC7DF4"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@barrayseoul",
+   "url": "https://t1.kakaocdn.net/mystore/3976127D07F54976B9652F815D505ACB"
+  },
+  {
+   "file": "raw_04.jpg",
+   "source": "@barrayseoul",
+   "url": "https://t1.kakaocdn.net/mystore/3CA69A69E6284B86B42A2947A07D0BB9"
+  },
+  {
+   "file": "raw_05.jpg",
+   "source": "@barrayseoul",
+   "url": "https://t1.kakaocdn.net/mystore/5335EAFDFFF54069AA89EC1213716F25"
+  }
+ ],
+ "previous_links": [
   {
    "file": "raw_01",
    "credit": "@barrayseoul",

@@ -1,0 +1,83 @@
+{
+ "shop": "와옥",
+ "ig": "waoak.seoul",
+ "address_kakao": "서울 종로구 북촌로5나길 3-7 1층",
+ "permission": "2026-12-27 16:35 DM 회신 '네 부탁드립니다', 조건 없음",
+ "conditions": "사진 출처(@waoak.seoul)·가게명 '와옥' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/1949718539)",
+ "collected": "2026-12-27",
+ "status": "ready",
+ "note": "1·2번 매장 내부·한옥 외관, 3·4번 시그니처 칵테일(산초 테파체·블랑 드 토마토) 소개 카드, 5~14번 메뉴판 이미지",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/F7073DE254F5484F94081810911AB128"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/58B451425A33408BA4270225B991AF70"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/A9A835AE92824E4B87B5F336961C5222"
+  },
+  {
+   "file": "raw_04.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/65416BC3D0954BD999D8279D3A06DAF2"
+  },
+  {
+   "file": "raw_05.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/A53337004F0A4ED1B0A11655BC83AA8A"
+  },
+  {
+   "file": "raw_06.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/A028DDFEC0824E3B8CC88098927B7BF2"
+  },
+  {
+   "file": "raw_07.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/64240B527B784098A702B795907201F2"
+  },
+  {
+   "file": "raw_08.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/45F1278801AE4B448FBC8CA80E5A2767"
+  },
+  {
+   "file": "raw_09.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/48FEF01232734B7A994F7C5C1D035405"
+  },
+  {
+   "file": "raw_10.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/37939B56226845E894BC62F620BF87B5"
+  },
+  {
+   "file": "raw_11.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/95F345883E5842BEB02D6E4AF2548660"
+  },
+  {
+   "file": "raw_12.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/2BC8C1CC04C44C1D90F00C3C38C6860C"
+  },
+  {
+   "file": "raw_13.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/9B5FA316301A40BA8164CEEBDC1092C4"
+  },
+  {
+   "file": "raw_14.jpg",
+   "source": "@waoak.seoul",
+   "url": "https://t1.kakaocdn.net/mystore/760ECFB5469547FF95AD0E9884198B27"
+  }
+ ]
+}

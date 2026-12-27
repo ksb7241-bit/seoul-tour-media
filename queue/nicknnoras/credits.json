@@ -1,0 +1,28 @@
+{
+ "shop": "닉앤노라",
+ "ig": "nicknnoras",
+ "address_kakao": "서울 성동구 무수막길 61-1 1층",
+ "permission": "2026-12-27 16:35 DM 회신 '네', 조건 없음",
+ "conditions": "사진 출처(@nicknnoras)·가게명 '닉앤노라' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/64872798)",
+ "collected": "2026-12-27",
+ "status": "ready",
+ "note": "카카오 매장주 사진 3장뿐(1번 로고, 2번 바 내부, 3번 술병) — 음식·칵테일 사진은 인스타 보충 필요",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "source": "@nicknnoras",
+   "url": "https://t1.kakaocdn.net/mystore/AB3C74AF67BF493B89C2555C659351ED"
+  },
+  {
+   "file": "raw_02.jpg",
+   "source": "@nicknnoras",
+   "url": "https://t1.kakaocdn.net/mystore/9FE12BE2033C4132953FFAB3A5CEB325"
+  },
+  {
+   "file": "raw_03.jpg",
+   "source": "@nicknnoras",
+   "url": "https://t1.kakaocdn.net/mystore/53F2ADD95A4A44D18066E1E75E19133F"
+  }
+ ]
+}
