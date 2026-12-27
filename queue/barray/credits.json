@@ -1,0 +1,62 @@
+{
+ "shop": "바레이",
+ "ig": "barrayseoul",
+ "permission": "DM 회신 '네 그래주시면 감사하죠ㅎㅎ 잘부탁드립니다~'(12/27 13:19), 조건 없음",
+ "conditions": "출처(@barrayseoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @barrayseoul 직접 게시 사진",
+ "collected": "2026-12-27",
+ "status": "links_only",
+ "note": "인스타 원본 이미지 URL을 브라우저에서 꺼낼 수 없어(쿼리 문자열 차단) 사진 0장, 카카오맵 매장주 사진도 새 화면에서 못 받음 — 수동 저장 필요",
+ "photos": [
+  {
+   "file": "raw_01",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DUQeDwUkVjp/"
+  },
+  {
+   "file": "raw_02",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWioxfeEV2Q/"
+  },
+  {
+   "file": "raw_03",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DcdQTcZEcIz/"
+  },
+  {
+   "file": "raw_04",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWqpl8_kWm_/"
+  },
+  {
+   "file": "raw_05",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWnkh6PESKL/"
+  },
+  {
+   "file": "raw_06",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWnkTpakfql/"
+  },
+  {
+   "file": "raw_07",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWf5F_qkU9h/"
+  },
+  {
+   "file": "raw_08",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DVA3hObkYQm/"
+  },
+  {
+   "file": "raw_09",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DWf454gkXFx/"
+  },
+  {
+   "file": "raw_10",
+   "credit": "@barrayseoul",
+   "post": "https://www.instagram.com/p/DJ8ylPTSjsN/"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "shop": "랑케",
+ "ig": "ranke.seoul",
+ "permission": "DM 회신 '넵'(약 12/26, 12/27 확인), 조건 없음",
+ "conditions": "출처(@ranke.seoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @ranke.seoul 직접 게시 사진",
+ "collected": "2026-12-27",
+ "status": "links_only",
+ "note": "인스타 원본 이미지 URL을 브라우저에서 꺼낼 수 없어(쿼리 문자열 차단) 사진 0장, 카카오맵 매장주 사진도 새 화면에서 못 받음 — 수동 저장 필요",
+ "photos": [
+  {
+   "file": "raw_01",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/DgmjeYeE56m/"
+  },
+  {
+   "file": "raw_02",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/DftwqRbk2_q/"
+  },
+  {
+   "file": "raw_03",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/DeddmvtE-p4/"
+  },
+  {
+   "file": "raw_04",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/DeJJlJXE1L9/"
+  },
+  {
+   "file": "raw_05",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/Dd5x6AOExal/"
+  },
+  {
+   "file": "raw_06",
+   "credit": "@ranke.seoul",
+   "post": "https://www.instagram.com/p/DhUTVBFEyo-/"
+  }
+ ]
+}
