@@ -1,0 +1,77 @@
+{
+ "shop": "써라운드",
+ "ig": "cafe_surround",
+ "permission": "DM 회신 '네'(12/27 19:42), 조건 없음",
+ "conditions": "출처(@cafe_surround) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @cafe_surround 직접 게시 사진",
+ "collected": "2026-12-28",
+ "status": "ready",
+ "note": "가게 인스타 직접 게시 사진 13장(매장 내부·통창 산 전망·트리·디저트·음료, 프로필 그리드 원본 1440px). 행사 장식·넷플릭스 패러디·문구 이미지 제외. 08은 손님 뒷모습 실루엣 작게 나옴. 카카오맵 매장주제공 6장은 새 화면에서 못 받음",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DhCrbvoO-eb/"
+  },
+  {
+   "file": "raw_02.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DgzbXKbO4S8/"
+  },
+  {
+   "file": "raw_03.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DgMv14Oliix/"
+  },
+  {
+   "file": "raw_04.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DeyuvK0vcNC/"
+  },
+  {
+   "file": "raw_05.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/Det6M6GvbPE/"
+  },
+  {
+   "file": "raw_06.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DXOguUuj6ul/"
+  },
+  {
+   "file": "raw_07.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DWyKy36j6XC/"
+  },
+  {
+   "file": "raw_08.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DVs5Fzzj8ez/"
+  },
+  {
+   "file": "raw_09.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DU7GSqyj8r8/"
+  },
+  {
+   "file": "raw_10.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DTmQRL9j7X_/"
+  },
+  {
+   "file": "raw_11.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DSOgMmbD_O8/"
+  },
+  {
+   "file": "raw_12.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DR3upM4D4g5/"
+  },
+  {
+   "file": "raw_13.jpg",
+   "credit": "@cafe_surround",
+   "post": "https://www.instagram.com/p/DRyRCR0j_G6/"
+  }
+ ]
+}

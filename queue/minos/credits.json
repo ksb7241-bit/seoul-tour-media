@@ -1,0 +1,47 @@
+{
+ "shop": "미노스커피컬트",
+ "ig": "minoscoffeecult",
+ "permission": "DM 회신 '넵'(12/27 19:13), 조건 없음",
+ "conditions": "출처(@minoscoffeecult) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @minoscoffeecult 직접 게시 사진",
+ "collected": "2026-12-28",
+ "status": "ready",
+ "note": "가게 인스타 직접 게시 사진 7장(테라스 매장·마들렌·크레이프케이크·레드벨벳·타르트·딸기케이크). 공지 문구 2장·광고 포스터 2장 제외, 게시물 11개뿐. 카카오맵 매장주 사진 없음",
+ "photos": [
+  {
+   "file": "raw_01.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/Dc44k0tTTP3/"
+  },
+  {
+   "file": "raw_02.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DYbf2fJT7mY/"
+  },
+  {
+   "file": "raw_03.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DYT7Tzfk8xr/"
+  },
+  {
+   "file": "raw_04.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DX1Xt8sEy1p/"
+  },
+  {
+   "file": "raw_05.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DX1EaskE1ll/"
+  },
+  {
+   "file": "raw_06.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DX1D78yE1A3/"
+  },
+  {
+   "file": "raw_07.jpg",
+   "credit": "@minoscoffeecult",
+   "post": "https://www.instagram.com/p/DUHhyP4k3Qn/"
+  }
+ ]
+}
