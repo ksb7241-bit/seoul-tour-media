@@ -1,0 +1,72 @@
+{
+ "shop": "스코그",
+ "ig": "skogseoul_official",
+ "permission": "DM 회신 '네!'(약 12/28 저녁, 12/29 확인), 조건 없음",
+ "conditions": "출처(@skogseoul_official) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @skogseoul_official 직접 게시 사진",
+ "collected": "2026-12-29",
+ "status": "links_only",
+ "note": "인스타 원본 이미지 URL을 브라우저에서 꺼낼 수 없어(쿼리 문자열 차단) 사진 0장, 카카오맵(place 828618984) 매장주 사진도 새 화면에서 못 받음 — 수동 저장 필요. 피드 대부분 릴스라 커버 이미지 기준으로 고름. 공지·포스터·잡지 이미지(DgeebkEExz8, DfWsZh9k0jS, DfEqbRIzKAk) 제외",
+ "photos": [
+  {
+   "file": "raw_01",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DhUGVshTPJs/",
+   "desc": "트리 라이트 세리머니(릴스 커버)"
+  },
+  {
+   "file": "raw_02",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DfkCNLszcMy/",
+   "desc": "7.5m 골든 크리스마스 트리(릴스 커버)"
+  },
+  {
+   "file": "raw_03",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/Df9kIQBzjr-/",
+   "desc": "말차 포레 드 노엘(릴스 커버)"
+  },
+  {
+   "file": "raw_04",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/Df9Jnq3TtjR/",
+   "desc": "루즈 쇼콜라 소파 케이크(릴스 커버)"
+  },
+  {
+   "file": "raw_05",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DfQ3ezbziPR/",
+   "desc": "붉은 건축 공간(릴스 커버)"
+  },
+  {
+   "file": "raw_06",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DdgbK98z7Sn/",
+   "desc": "세서미 샤토 페이스트리(릴스 커버)"
+  },
+  {
+   "file": "raw_07",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/p/DdgXuC8z1io/",
+   "desc": "남한산성 매장 사진"
+  },
+  {
+   "file": "raw_08",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/Dc0cRr7T_k5/",
+   "desc": "마시멜로 초콜릿 페이스트리(릴스 커버)"
+  },
+  {
+   "file": "raw_09",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DciDnpWTU2X/",
+   "desc": "S.S.C Ver.2 무스 케이크(릴스 커버)"
+  },
+  {
+   "file": "raw_10",
+   "credit": "@skogseoul_official",
+   "post": "https://www.instagram.com/reel/DZBwxxizCnr/",
+   "desc": "레몬 누아르 폰테인(릴스 커버)"
+  }
+ ]
+}
