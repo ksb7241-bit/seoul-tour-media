@@ -634,5 +634,18 @@
   "name": "Rolling – BoxCat Games",
   "credit": "Rolling – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
   "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_13_-_Rolling.ogg"
+ },
+ {
+  "file": "commons/boxcat_melody.mp3",
+  "mood": [
+   "night",
+   "cafe",
+   "date"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Melody – BoxCat Games",
+  "credit": "Melody – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_18_-_Melody.ogg"
  }
 ]

@@ -1,0 +1,31 @@
+{
+ "credit": "사진 제공: 랑케 @ranke.seoul",
+ "slides": [
+  {"kind": "cover", "photo": "queue/ranke/raw_05.jpg", "fx": 0.5,
+   "hook": "음악 흐르는 작은 바", "title": "랑케", "addr": "용산구 신흥로 9 1층", "park": "해방촌 · 칵테일 바",
+   "label": "해방촌 · 칵테일 바",
+   "feed_title": ["해방촌 언덕의 작은 바", "음악과 시즌 칵테일"],
+   "feed_sub": ["랑케 · 서울 용산구 신흥로 9 1층", "제철 과일·재료로 바뀌는 시즌 칵테일"],
+   "cover_title": ["음악 흐르는", "해방촌 칵테일 바"], "cover_sub": "랑케 · 해방촌"},
+  {"photo": "queue/ranke/raw_02.jpg", "fx": 0.5, "hook": "제주 감귤 듬뿍", "title": "감태와 감귤",
+   "feed_title": ["감태 한 장 올린", "감귤 칵테일 GAM GAM"],
+   "feed_rows": ["제주 감귤즙에 데킬라·오렌지·쿠앵트로·레몬", "새콤달콤한 시즌 칵테일 (에스콰이어 11.16)"]},
+  {"photo": "queue/ranke/raw_01.jpg", "fx": 0.4, "hook": "딸기 가득", "title": "딸기 칵테일",
+   "feed_title": ["새빨간 딸기 옆에", "딸기 칵테일 한 잔"],
+   "feed_rows": ["제철 과일로 메뉴가 바뀌는 시즌 칵테일", "브라우니 한 조각 곁들여서"]},
+  {"photo": "queue/ranke/raw_03.jpg", "fx": 0.5, "hook": "배 향 가득", "title": "배 칵테일",
+   "feed_title": ["배 한 쌍 사이에", "맑은 배 칵테일"],
+   "feed_rows": ["하얀 도자기 병과 함께 나온 시즌 한 잔", "과일 향 은은한 칵테일 좋아하면 저장"]},
+  {"photo": "queue/ranke/raw_04.jpg", "fx": 0.4, "hook": "치즈 한 조각과", "title": "크리미 칵테일",
+   "feed_title": ["치즈 한 조각과", "크리미한 칵테일"],
+   "feed_rows": ["치즈·후추를 곁들인 부드러운 한 잔", "가게 인스타에 올라온 시즌 메뉴예요"]},
+  {"photo": "queue/ranke/raw_05.jpg", "fx": 0.5, "hook": "구운 무화과 올린", "title": "무화과 칵테일",
+   "feed_title": ["구운 무화과 올린", "무화과 칵테일"],
+   "feed_rows": ["계절마다 과일이 바뀌는 랑케 시즌 칵테일", "여름엔 수박·살구 칵테일도 있었대요"]},
+  {"kind": "info", "photo": "queue/ranke/raw_03.jpg", "fx": 0.5, "hook": "가기 전 체크", "title": "방문 정보",
+   "feed_title": ["방문 전", "체크하기"],
+   "rows": [["주소", "서울 용산구 신흥로 9 1층"], ["분위기", "음악이 흐르는 캐주얼 뮤직 바"], ["메뉴", "계절마다 바뀌는 시즌 칵테일"], ["영업", "영업시간·휴무는 가게 인스타 확인"], ["인스타", "@ranke.seoul"]]},
+  {"kind": "end", "photo": "queue/ranke/raw_02.jpg", "fx": 0.5, "title": "칵테일 메이트 소환!",
+   "lines": ["같이 갈 술친구 태그하기", "저장해두고 해방촌 갈 때 꺼내보기", "서울·근교 핫플은 @seoul_tour_"]}
+ ]
+}
