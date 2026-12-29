@@ -5,68 +5,62 @@
  "conditions": "출처(@skogseoul_official) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "가게 인스타그램 @skogseoul_official 직접 게시 사진",
  "collected": "2026-12-29",
- "status": "links_only",
- "note": "인스타 원본 이미지 URL을 브라우저에서 꺼낼 수 없어(쿼리 문자열 차단) 사진 0장, 카카오맵(place 828618984) 매장주 사진도 새 화면에서 못 받음 — 수동 저장 필요. 피드 대부분 릴스라 커버 이미지 기준으로 고름. 공지·포스터·잡지 이미지(DgeebkEExz8, DfWsZh9k0jS, DfEqbRIzKAk) 제외",
+ "status": "ready",
+ "note": "12/29 10시 실행: 가게 인스타 프로필 그리드 이미지 9장 확보(페이지 안 fetch→묶음 다운로드). 공지·포스터·잡지(DgeebkEExz8, DfWsZh9k0jS, DfEqbRIzKAk), 모델 인물 사진(Df9Jnq3TtjR), 출시일·광고 문구 이미지(DciDnpWTU2X, DZ7LORlTFBX), 여름 시즌 문구(DY_u-MBTG9Y) 제외. 릴스는 커버 이미지라 해상도 640~1350px",
  "photos": [
   {
-   "file": "raw_01",
+   "file": "raw_01.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/DhUGVshTPJs/",
-   "desc": "트리 라이트 세리머니(릴스 커버)"
+   "desc": "트리 라이트 세리머니 매장 입구(릴스 커버, 20·21·22시 문구)"
   },
   {
-   "file": "raw_02",
+   "file": "raw_02.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/DfkCNLszcMy/",
-   "desc": "7.5m 골든 크리스마스 트리(릴스 커버)"
+   "desc": "7.5m 골든 크리스마스 트리"
   },
   {
-   "file": "raw_03",
+   "file": "raw_03.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/Df9kIQBzjr-/",
-   "desc": "말차 포레 드 노엘(릴스 커버)"
+   "desc": "말차 포레 드 노엘(크리스마스 한정)"
   },
   {
-   "file": "raw_04",
-   "credit": "@skogseoul_official",
-   "post": "https://www.instagram.com/reel/Df9Jnq3TtjR/",
-   "desc": "루즈 쇼콜라 소파 케이크(릴스 커버)"
-  },
-  {
-   "file": "raw_05",
+   "file": "raw_05.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/DfQ3ezbziPR/",
-   "desc": "붉은 건축 공간(릴스 커버)"
+   "desc": "붉은 사운드 갤러리 공간"
   },
   {
-   "file": "raw_06",
+   "file": "raw_06.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/DdgbK98z7Sn/",
-   "desc": "세서미 샤토 페이스트리(릴스 커버)"
+   "desc": "세서미 샤토 페이스트리"
   },
   {
-   "file": "raw_07",
+   "file": "raw_07.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/p/DdgXuC8z1io/",
-   "desc": "남한산성 매장 사진"
+   "desc": "시즌 오브제 페이스트리 2종(마롱 쿠튀르·세서미 샤토)"
   },
   {
-   "file": "raw_08",
+   "file": "raw_08.jpg",
    "credit": "@skogseoul_official",
    "post": "https://www.instagram.com/reel/Dc0cRr7T_k5/",
-   "desc": "마시멜로 초콜릿 페이스트리(릴스 커버)"
+   "desc": "초코 프루트 멜로 페이스트리"
   },
   {
-   "file": "raw_09",
+   "file": "raw_11.jpg",
    "credit": "@skogseoul_official",
-   "post": "https://www.instagram.com/reel/DciDnpWTU2X/",
-   "desc": "S.S.C Ver.2 무스 케이크(릴스 커버)"
+   "post": "https://www.instagram.com/p/DZB0BtBzw-F/",
+   "desc": "오브제 페이스트리(레몬 누아르 퐁텐 단면 추정)"
   },
   {
-   "file": "raw_10",
+   "file": "raw_12.jpg",
    "credit": "@skogseoul_official",
-   "post": "https://www.instagram.com/reel/DZBwxxizCnr/",
-   "desc": "레몬 누아르 폰테인(릴스 커버)"
+   "post": "https://www.instagram.com/p/DZBwxxizCnr/",
+   "desc": "레몬 누아르 퐁텐"
   }
  ]
 }
