@@ -647,5 +647,57 @@
   "name": "Melody – BoxCat Games",
   "credit": "Melody – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
   "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_18_-_Melody.ogg"
+ },
+ {
+  "file": "commons/boxcat_passing_time.mp3",
+  "mood": [
+   "info",
+   "cafe",
+   "morning"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Passing Time – BoxCat Games",
+  "credit": "Passing Time – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_12_-_Passing_Time.ogg"
+ },
+ {
+  "file": "commons/boxcat_map_theme.mp3",
+  "mood": [
+   "info",
+   "date",
+   "festival"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Map Theme – BoxCat Games",
+  "credit": "Map Theme – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_17_-_Map_Theme.ogg"
+ },
+ {
+  "file": "commons/boxcat_mt_fox_shop.mp3",
+  "mood": [
+   "popup",
+   "food",
+   "cafe"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Mt Fox Shop – BoxCat Games",
+  "credit": "Mt Fox Shop – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_02_-_Mt_Fox_Shop.ogg"
+ },
+ {
+  "file": "commons/boxcat_mission.mp3",
+  "mood": [
+   "festival",
+   "popup",
+   "info"
+  ],
+  "start": 0,
+  "license": "CC BY 3.0",
+  "name": "Mission – BoxCat Games",
+  "credit": "Mission – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
+  "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_19_-_Mission.ogg"
  }
 ]
