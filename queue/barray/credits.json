@@ -6,7 +6,7 @@
  "conditions": "사진 출처(@barrayseoul)·가게명 '바레이' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/258344708)",
  "collected": "2026-12-27",
- "status": "ready",
+ "status": "posted",
  "note": "1·3번 매장 내부, 2번 입구, 4번 위스키 진열장, 5번 트리 장식. 이전 links_only 기록(인스타 게시물 10개)은 previous_links 에 보관",
  "photos": [
   {
@@ -86,5 +86,6 @@
    "credit": "@barrayseoul",
    "post": "https://www.instagram.com/p/DJ8ylPTSjsN/"
   }
- ]
+ ],
+ "posted": "2026-12-30 저녁 후기형 posts/2026-12-30-barray"
 }
