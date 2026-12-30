@@ -1,0 +1,31 @@
+{
+ "credit": "사진 제공: 바레이 @barrayseoul",
+ "slides": [
+  {"kind": "cover", "photo": "queue/barray/raw_01.jpg", "fx": 0.5,
+   "hook": "종각 골목 한옥 바", "title": "바레이", "addr": "종로구 종로7길 29-19 1층", "park": "종각 · 위스키 카페 겸 바",
+   "label": "종각 · 위스키 바",
+   "feed_title": ["종각 골목 한옥에 숨은", "위스키 카페 겸 바"],
+   "feed_sub": ["바레이 · 서울 종로구 종로7길 29-19 1층", "낮엔 커피, 밤엔 위스키 한 잔"],
+   "cover_title": ["한옥에서", "위스키 한 잔"], "cover_sub": "바레이 · 종각"},
+  {"photo": "queue/barray/raw_02.jpg", "fx": 0.4, "hook": "골목 안 나무 문", "title": "BAR RAY 입구",
+   "feed_title": ["리스 걸린 나무 문", "여기가 입구예요"],
+   "feed_rows": ["종각역 근처 청진동 골목 안 1층", "BAR RAY 간판을 찾으면 돼요"]},
+  {"photo": "queue/barray/raw_03.jpg", "fx": 0.45, "hook": "서까래 아래", "title": "아늑한 좌석",
+   "feed_title": ["한옥 서까래 아래", "노란 불빛 좌석"],
+   "feed_rows": ["한옥을 리모델링한 고즈넉한 카페 겸 바 (GQ 12.11)", "바 좌석과 테이블석이 함께 있어요"]},
+  {"photo": "queue/barray/raw_04.jpg", "fx": 0.5, "hook": "벽 한가득", "title": "위스키 진열장",
+   "feed_title": ["벽 한가득", "위스키 진열장"],
+   "feed_rows": ["위스키는 잔·병으로, 테이스팅 세트도 있어요", "두 번째 잔은 바텐더 추천 받아 고르기 (GQ)"]},
+  {"photo": "queue/barray/raw_01.jpg", "fx": 0.3, "hook": "낮엔 커피", "title": "밤엔 위스키",
+   "feed_title": ["낮엔 커피", "밤엔 위스키"],
+   "feed_rows": ["커피·음료부터 칵테일까지 한 곳에서", "평일엔 오전 11시부터 문 열어요"]},
+  {"photo": "queue/barray/raw_05.jpg", "fx": 0.5, "hook": "연말 종로 데이트", "title": "마무리는 여기",
+   "feed_title": ["연말 종로 데이트", "마무리 한 잔"],
+   "feed_rows": ["GQ 연말 종로 데이트 코스(12.11)에 소개된 곳", "저녁 먹고 위스키 한 잔으로 마무리"]},
+  {"kind": "info", "photo": "queue/barray/raw_03.jpg", "fx": 0.5, "hook": "가기 전 체크", "title": "방문 정보",
+   "feed_title": ["방문 전", "체크하기"],
+   "rows": [["주소", "서울 종로구 종로7길 29-19 1층"], ["영업", "평일 11:00~01:00 · 주말 17:00~24:00"], ["메뉴", "커피·위스키(잔/병)·테이스팅 세트·칵테일"], ["주차", "주차 불가"], ["인스타", "@barrayseoul"]]},
+  {"kind": "end", "photo": "queue/barray/raw_02.jpg", "fx": 0.4, "title": "위스키 메이트 소환!",
+   "lines": ["같이 갈 술친구 태그하기", "저장해두고 종각 갈 때 꺼내보기", "서울·근교 핫플은 @seoul_tour_"]}
+ ]
+}
