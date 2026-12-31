@@ -699,5 +699,19 @@
   "name": "Mission – BoxCat Games",
   "credit": "Mission – BoxCat Games, CC BY 3.0 (Wikimedia Commons, 편집)",
   "page": "https://commons.wikimedia.org/wiki/File:BoxCat_Games_-_19_-_Mission.ogg"
+ },
+ {
+  "file": "commons/komiku_bicycle.mp3",
+  "mood": [
+   "info",
+   "kids",
+   "bright",
+   "festival"
+  ],
+  "start": 0,
+  "license": "CC0",
+  "name": "Bicycle – Komiku",
+  "credit": "Bicycle – Komiku, CC0 (Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/wiki/File:Komiku_-_12_-_Bicycle.ogg"
  }
 ]
