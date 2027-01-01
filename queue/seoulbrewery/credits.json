@@ -1,0 +1,60 @@
+{
+ "shop": "서울브루어리 성수",
+ "ig": "seoulbrewery",
+ "permission": "DM 회신 '네 감사합니다:)'(약 12/30, 1/2 확인), 조건 없음",
+ "conditions": "출처(@seoulbrewery) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @seoulbrewery 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. 합정점·성수점 공용 브랜드 계정 — 성수점 사진인지 확인 필요. 포스터·이벤트 문구·인물 사진 제외",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/DhT4nXPCE7_/",
+   "desc": "흑맥주·캔과 트리"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/DhNHnDaCExy/",
+   "desc": "크리스마스 케이크·커피(작은 문구)"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/Dg9rqeGiCG_/",
+   "desc": "리본 장식 매장 외관"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/DhFgD0rH3yq/",
+   "desc": "맥주 잔·캔"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/DgzZluQkbSr/",
+   "desc": "맥주 한 잔"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/DgKCTcQk0gv/",
+   "desc": "건물 외관"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/Df9V-8RH7go/",
+   "desc": "스타우트·캔"
+  },
+  {
+   "file": null,
+   "credit": "@seoulbrewery",
+   "post": "https://www.instagram.com/p/Dhg9vcgiF0W/",
+   "desc": "캔·맥주(토토피아 협업 태그)"
+  }
+ ]
+}

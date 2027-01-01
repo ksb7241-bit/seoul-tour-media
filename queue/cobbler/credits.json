@@ -1,0 +1,36 @@
+{
+ "shop": "코블러",
+ "ig": "cobbler_seoul",
+ "permission": "DM 회신 '네'(약 12/30, 1/2 확인), 조건 없음",
+ "conditions": "출처(@cobbler_seoul) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @cobbler_seoul 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. 피드 대부분 포스터·인물·연희점/게스트 계정 협업 게시물이라 직접 사진 4장뿐(2023년). 추가 사진 수동 보충 필요",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@cobbler_seoul",
+   "post": "https://www.instagram.com/p/DQGk7wAE8xG/",
+   "desc": "바 내부(수상 문구)"
+  },
+  {
+   "file": null,
+   "credit": "@cobbler_seoul",
+   "post": "https://www.instagram.com/reel/C1goKLyxFFa/",
+   "desc": "입구 간판"
+  },
+  {
+   "file": null,
+   "credit": "@cobbler_seoul",
+   "post": "https://www.instagram.com/p/C0jBThSRJnj/",
+   "desc": "크리스마스 트리"
+  },
+  {
+   "file": null,
+   "credit": "@cobbler_seoul",
+   "post": "https://www.instagram.com/p/CzXGKIRhe5x/",
+   "desc": "칵테일"
+  }
+ ]
+}

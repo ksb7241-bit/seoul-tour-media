@@ -1,0 +1,60 @@
+{
+ "shop": "어차 연남점",
+ "ig": "uhcha.official",
+ "permission": "DM 회신 '네 가능합니다'(약 12/30, 1/2 확인), 조건 없음",
+ "conditions": "출처(@uhcha.official) 표기, 게시물에 계정 태그(요청 DM에서 약속)",
+ "source": "가게 인스타그램 @uhcha.official 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. 크리스마스 굿즈·문구 이미지·대관 안내 제외",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/p/DPOGVA5k04q/",
+   "desc": "음료·디저트"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/reel/DPYJkNWE4ey/",
+   "desc": "차 따르기"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/p/DRReuppk6Ag/",
+   "desc": "티 테이스팅"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/reel/DhPFArdT_ez/",
+   "desc": "창가 겨울 풍경"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/reel/DgtujfgzxUm/",
+   "desc": "창가 장식(in winter 문구)"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/p/DdQTlaOE6gU/",
+   "desc": "차 세트"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/p/DdJEZuekydD/",
+   "desc": "매장 좌석"
+  },
+  {
+   "file": null,
+   "credit": "@uhcha.official",
+   "post": "https://www.instagram.com/reel/DflhgMezx9v/",
+   "desc": "차 따르기·유자"
+  }
+ ]
+}

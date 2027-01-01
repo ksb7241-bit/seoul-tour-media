@@ -1,0 +1,66 @@
+{
+ "shop": "복싱타이거",
+ "ig": "theboxingtiger",
+ "permission": "DM 회신 '네' '나중애 링크도 하나 부탁드림돠!'(12/30 20:24)",
+ "conditions": "출처(@theboxingtiger) 표기, 계정 태그, 게시 후 링크 공유",
+ "source": "가게 인스타그램 @theboxingtiger 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. 피드 상단 대부분 휴무·영업시간 공지 이미지라 제외, 인물 단체사진 제외",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/Det5R2GTPt-/",
+   "desc": "위스키 병"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DZe8eGjTrqk/",
+   "desc": "글렌드로낙·글라스"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DZM6dNITnoH/",
+   "desc": "백바 선반"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DY67M42z3E5/",
+   "desc": "라크 위스키"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DYZZyIVExm7/",
+   "desc": "헨드릭스 진 바"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DUxwobJE7D1/",
+   "desc": "국수·칵테일"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DSrzQHQE-4E/",
+   "desc": "바 야경"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DSXLYEQE3P4/",
+   "desc": "돔 칵테일"
+  },
+  {
+   "file": null,
+   "credit": "@theboxingtiger",
+   "post": "https://www.instagram.com/p/DR1rZ7wE1Ho/",
+   "desc": "얼음 칵테일"
+  }
+ ]
+}

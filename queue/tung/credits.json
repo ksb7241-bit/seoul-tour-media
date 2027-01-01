@@ -1,0 +1,60 @@
+{
+ "shop": "텅",
+ "ig": "tung_seoul",
+ "permission": "DM 회신 '네, 텅 인스타 계정에 올라온 사진은 출처와 함께 자유롭게 사용하셔도 됩니다'(약 12/30, 1/2 확인)",
+ "conditions": "출처(@tung_seoul) 표기",
+ "source": "가게 인스타그램 @tung_seoul 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. ",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DhCLvh-Ess-/",
+   "desc": "딸기 쉬폰 케이크"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DdnutfsSwwM/",
+   "desc": "건물 외관"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DbKz1HiEs0V/",
+   "desc": "치즈케이크 디저트"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/reel/DY3tsubSjeB/",
+   "desc": "메론 쉬폰 케이크"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DXn-TjCEq8l/",
+   "desc": "메론 쉬폰"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DXgPe4ckmYy/",
+   "desc": "음료"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DV45B49EmiN/",
+   "desc": "딸기 케이크"
+  },
+  {
+   "file": null,
+   "credit": "@tung_seoul",
+   "post": "https://www.instagram.com/p/DUXEMr2Ex3z/",
+   "desc": "케이크"
+  }
+ ]
+}

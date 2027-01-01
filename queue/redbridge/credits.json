@@ -1,0 +1,60 @@
+{
+ "shop": "레드브릿지",
+ "ig": "redbridge_paju",
+ "permission": "DM 회신 '사진은 출처(@redbridge_paju) 표기와 계정 태그 부탁드리며, 사용하셔도 됩니다'(약 12/30, 1/2 확인)",
+ "conditions": "출처(@redbridge_paju) 표기, 계정 태그",
+ "source": "가게 인스타그램 @redbridge_paju 직접 게시 사진",
+ "collected": "2027-01-02",
+ "status": "links_only",
+ "note": "1/2 실행: 원본 이미지 주소를 브라우저에서 가져오지 못하고(쿼리 문자열 차단) 내 컴퓨터 다운로드 폴더 접근도 막혀 사진 파일은 못 받음. 고른 게시물 링크만 기록. 릴스는 커버 이미지. 광고(레드 뱅쇼·AI 포토부스)·큰 문구 이미지 제외",
+ "photos": [
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/DSYvzalErir/",
+   "desc": "눈 내린 테라스"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/DOr4jsBiAB1/",
+   "desc": "마장호수 전망"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/DhnfKSAI0QQ/",
+   "desc": "설경 테라스"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/Dhg3QURILsa/",
+   "desc": "눈 덮인 산 전망"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/DhScEaYovbW/",
+   "desc": "딸기 케이크"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/reel/DhSQsujIPsS/",
+   "desc": "크림 커피"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/p/DhFWH89kbG2/",
+   "desc": "딸기 케이크"
+  },
+  {
+   "file": null,
+   "credit": "@redbridge_paju",
+   "post": "https://www.instagram.com/p/Dg_jmE6EY8i/",
+   "desc": "빵·수프"
+  }
+ ]
+}
