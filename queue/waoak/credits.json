@@ -6,7 +6,7 @@
  "conditions": "사진 출처(@waoak.seoul)·가게명 '와옥' 표기, 게시물에 계정 태그(요청 DM에서 약속)",
  "source": "카카오맵 매장주 제공 사진 (place.map.kakao.com/1949718539)",
  "collected": "2026-12-27",
- "status": "ready",
+ "status": "posted",
  "note": "1·2번 매장 내부·한옥 외관, 3·4번 시그니처 칵테일(산초 테파체·블랑 드 토마토) 소개 카드, 5~14번 메뉴판 이미지",
  "photos": [
   {
@@ -79,5 +79,6 @@
    "source": "@waoak.seoul",
    "url": "https://t1.kakaocdn.net/mystore/760ECFB5469547FF95AD0E9884198B27"
   }
- ]
+ ],
+ "posted": "2027-01-01 저녁 posts/2027-01-01-waoak"
 }
