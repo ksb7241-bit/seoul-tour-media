@@ -1,0 +1,24 @@
+{
+ "prepared": true,
+ "type": "티어표",
+ "category": "맛집 순위",
+ "publish_date": "2027-01-08",
+ "slot": "티어",
+ "prepared_note": "계정 주인 지시(1/2): 주 1회 추가 발행 '서울 음식별 맛집 티어표'. 카카오맵 평점 기준, 음식 사진은 합법 자료 사진 1장, 가게는 이름·동네·평점만 표기(가게 사진·태그 없음).",
+ "topic": "서울 칼국수 티어표 (카카오맵 평점 S4·A4·B6)",
+ "files": {
+  "carousel": [
+   "feed/01.jpg"
+  ],
+  "carousel_caption": "caption.txt",
+  "reel": "reel.mp4",
+  "reel_caption": "reel_caption.txt",
+  "reel_cover": "cover.jpg",
+  "threads": "threads.json"
+ },
+ "music_pending": true,
+ "music": null,
+ "reel_trial": false,
+ "store_tag": null,
+ "user_tags": []
+}
