@@ -1,0 +1,29 @@
+{
+ "credit": "사진 제공: 닉앤노라 @nicknnoras (카카오맵 매장주 제공)",
+ "slides": [
+  {"kind": "cover", "photo": "queue/nicknnoras/raw_02.jpg", "fx": 0.5,
+   "hook": "새벽 4시까지 여는", "title": "닉앤노라", "addr": "성동구 무수막길 61-1", "park": "금호동 · 칵테일 바",
+   "label": "금호동 · 칵테일 바",
+   "feed_title": ["금호동 골목에 숨은", "새벽 4시 칵테일 바"],
+   "feed_sub": ["닉앤노라 · 서울 성동구 무수막길 61-1 1층", "화~일 20:00~04:00 · 월요일 휴무"],
+   "cover_title": ["새벽 4시까지", "칵테일 한 잔"], "cover_sub": "닉앤노라 · 금호동"},
+  {"photo": "queue/nicknnoras/raw_02.jpg", "fx": 0.35, "hook": "오렌지빛 바", "title": "은은한 바 테이블",
+   "feed_title": ["오렌지빛 조명 아래", "길게 뻗은 바 테이블"],
+   "feed_rows": ["벽 한가득 진열된 술병과 초록 넝쿨", "바텐더와 마주 앉는 바 좌석이 메인"]},
+  {"photo": "queue/nicknnoras/raw_03.jpg", "fx": 0.5, "hook": "선반 가득", "title": "아마로 컬렉션",
+   "feed_title": ["선반 가득", "이탈리아 아마로"],
+   "feed_rows": ["아베르나·치나르·몬테네그로 같은 허브 리큐르", "쌉싸름한 식후주가 궁금하다면 바텐더에게 추천받기"]},
+  {"photo": "queue/permits/sid3._.b3ll/raw_01.jpg", "fx": 0.5, "credit": "사진: @sid3._.b3ll (방문객, 허락받고 사용)",
+   "hook": "햇살 드는 창가", "title": "아마로 한 잔",
+   "feed_title": ["손님이 찍은", "창가의 아마로 한 잔"],
+   "feed_rows": ["통유리 창 너머 금호동 골목 풍경", "방문객 @sid3._.b3ll 님 사진"]},
+  {"photo": "queue/nicknnoras/raw_02.jpg", "fx": 0.75, "hook": "바텐더 추천", "title": "나이트캡 올드패션드",
+   "feed_title": ["바텐더가 추천한", "나이트캡 올드패션드"],
+   "feed_rows": [["추천", "제스트 오너 바텐더 김도형 (GQ 2026.8)"], ["한마디", "최고의 바는 집 근처에 있는 바"], ["포인트", "늦은 밤 마무리 한 잔으로 딱"]]},
+  {"kind": "info", "photo": "queue/nicknnoras/raw_03.jpg", "fx": 0.3, "hook": "가기 전 체크", "title": "방문 정보",
+   "feed_title": ["방문 전", "체크하기"],
+   "rows": [["주소", "서울 성동구 무수막길 61-1 1층"], ["영업", "화~일 20:00~04:00"], ["휴무", "월요일"], ["주차", "정보 없음 · 대중교통 추천"], ["인스타", "@nicknnoras"]]},
+  {"kind": "end", "photo": "queue/nicknnoras/raw_02.jpg", "fx": 0.6, "title": "2차 메이트 소환!",
+   "lines": ["같이 갈 사람 태그하기", "저장해두고 금호동 갈 때 꺼내보기", "서울·근교 핫플은 @seoul_tour_"]}
+ ]
+}

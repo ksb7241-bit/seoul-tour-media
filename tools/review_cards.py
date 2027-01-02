@@ -44,6 +44,7 @@ def pin(d, x, y, r=22):
     d.ellipse([x - 8, y - 18, x + 8, y - 2], fill=BLACK)
 
 def render(sl, W, H, idx, total, credit, mode):
+    credit = sl.get("credit", credit)  # 장마다 다른 출처(방문객 사진 📷 @아이디)
     if mode == "feed" and sl.get("kind", "photo") == "cover":  # 캐러셀 표지: 에디토리얼 스타일(12/13 지시)
         from feed_cover import editorial_cover
         return editorial_cover(sl["photo"], title=sl.get("feed_title") or [sl["hook"], sl["title"]],
